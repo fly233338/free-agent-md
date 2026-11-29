@@ -42,6 +42,12 @@
       "commit_sha": "a3759d919719439fd6324779d4041ded29a5683e",
       "pushed_at": "2026-11-23T12:50:18Z",
       "stars": 92565
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "ef10681436a3ccbe5a3edac962803c8c544cf88f",
+      "pushed_at": "2026-11-29T11:47:09Z",
+      "stars": 92518
     }
   ],
   "repo_id": 12888993

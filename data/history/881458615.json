@@ -2,12 +2,6 @@
   "full_name": "browser-use/browser-use",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "b49a68e4060acb226da8f784194fef301c53a6d7",
-      "pushed_at": "2026-10-30T04:28:51Z",
-      "stars": 119547
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "b49a68e4060acb226da8f784194fef301c53a6d7",
       "pushed_at": "2026-10-31T01:18:25Z",
@@ -180,6 +174,12 @@
       "commit_sha": "456ff150afb8fd09fc32db1a0d4d64bd85c505cd",
       "pushed_at": "2026-11-28T04:47:43Z",
       "stars": 122260
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "456ff150afb8fd09fc32db1a0d4d64bd85c505cd",
+      "pushed_at": "2026-11-28T04:47:43Z",
+      "stars": 122326
     }
   ],
   "repo_id": 881458615

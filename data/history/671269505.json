@@ -2,12 +2,6 @@
   "full_name": "BerriAI/litellm",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "d1758cda91a663b4e00b35af0921389bc6e2c95e",
-      "pushed_at": "2026-10-30T10:05:00Z",
-      "stars": 62362
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "ff182c194e0b5f782e4a7d3405361fed11466416",
       "pushed_at": "2026-11-03T10:52:32Z",
@@ -60,6 +54,12 @@
       "commit_sha": "ea7cac95ffbe107b416ecf2d3795eee339b5cd86",
       "pushed_at": "2026-11-28T11:50:12Z",
       "stars": 64066
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "6d8c2e009e512c0932b6577f0fa4dcbaff4528be",
+      "pushed_at": "2026-11-29T12:03:17Z",
+      "stars": 64109
     }
   ],
   "repo_id": 671269505

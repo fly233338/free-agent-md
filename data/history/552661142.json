@@ -2,12 +2,6 @@
   "full_name": "langchain-ai/langchain",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "864754c5e293fba981302408fa3e2cf2f5f2d889",
-      "pushed_at": "2026-10-30T08:26:32Z",
-      "stars": 148705
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "5b0aeb7637fc415eb408dc31523609272bbb38e1",
       "pushed_at": "2026-10-31T08:15:40Z",
@@ -180,6 +174,12 @@
       "commit_sha": "0babe154b70f4931d969e908e97eccc5a8d654f8",
       "pushed_at": "2026-11-28T08:17:36Z",
       "stars": 150095
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "fbe26955936c0af7c0c5616ca62ebbbf0f0de216",
+      "pushed_at": "2026-11-29T08:16:46Z",
+      "stars": 150135
     }
   ],
   "repo_id": 552661142

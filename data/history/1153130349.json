@@ -2,12 +2,6 @@
   "full_name": "pingdotgg/t3code",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "32ecd71726fee16f335484c1f95cbce126d461f6",
-      "pushed_at": "2026-10-30T10:07:09Z",
-      "stars": 32203
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "ffaa1dba76d86c073533055e48d7f8f015c8a7b7",
       "pushed_at": "2026-10-31T09:44:08Z",
@@ -162,6 +156,12 @@
       "commit_sha": "eeac15617966f685e348c70a498bed9cfcb3fa48",
       "pushed_at": "2026-11-28T11:50:23Z",
       "stars": 82562
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "9677111b7495cffa3673599e6ff871eabd994fcc",
+      "pushed_at": "2026-11-29T11:56:45Z",
+      "stars": 83394
     }
   ],
   "repo_id": 1153130349

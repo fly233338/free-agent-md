@@ -15,10 +15,11 @@ Load task-specific guidance lazily through local skills.
 
 ## Critical Rules (Always Applicable)
 
-1. If you changed files, use `report_progress` to commit and push if available; otherwise, use Git directly after the same validation gates.
+1. After changes, validate then commit/push with `report_progress` if available, otherwise Git.
 2. Before **intermediate** `report_progress` calls, run `make agent-report-progress-no-test` (fast, no tests). Before the **final** `report_progress`, run `make agent-report-progress` (includes `test-unit`).
-   - `test-unit` is impacted-first by default (~30s target). Use `TEST_UNIT_RUN_FULL=1 make test-unit` or `make test-unit-all` when full-suite coverage is required.
-   - Run `test-unit` only once per PR — at the final push, not on every intermediate save.
+   - `test-unit` selects impacted tests (~30s runtime, plus compilation). Full: `make test-unit-all` or `TEST_UNIT_RUN_FULL=1 make test-unit`.
+   - [Fast/slow suites](CONTRIBUTING.md#cgo-unit-test-timing): neither alone is full coverage.
+   - Run `test-unit` once per PR at final push, not intermediate saves.
 3. After Go changes, run `make fmt`.
 4. After workflow markdown changes (`.md` under `.github/workflows/`), run `make recompile`.
 5. Do not add `.lock.yml` files to `.gitignore`.
@@ -27,7 +28,7 @@ Load task-specific guidance lazily through local skills.
 8. Execute plans without confirmation. In autopilot, act autonomously; never ask "Should I proceed?" or equivalent.
 9. **Instruction packing**: Copilot CLI prompt-file queries may expose only the first **8,000 UTF-8 bytes**, including metadata. Keep objective, mandatory constraints, task routes, verification and stop conditions within **7,500 bytes**. Put examples/detail afterward with early links. Use short, explicit imperatives; preserve semantics, safety and failure behavior. Follow `.github/skills/prompt-token-efficiency/SKILL.md`; run `make check-instruction-prefixes` for maintained entry points.
 10. **Grading contract**: Follow `.github/skills/operational-value-designer/SKILL.md`. Built-ins compute over the in-memory unified session in conclusion. Custom `graders.<distinct-id>.script` JavaScript and reserved `graders.operational-value.script` JavaScript run only in the separate graders job; operational value returns ordered `{id,value}` metrics whose first value is primary. Removed `graders.operational-value.run` declarations must fail with migration guidance to `script`; never ignore or translate them. Never add user code or steps to conclusion. Adopt workflow semantics and grader acceptance rules together; corrections are prospective and prior results are never rewritten.
-11. **Sandbox-compatible commands**: Use this worktree and `$TMPDIR` for scratch. `make` defaults tool caches there. For direct tools, export `GOCACHE="$TMPDIR/gh-aw-go-build" GOMODCACHE="$TMPDIR/gh-aw-go-mod" npm_config_cache="$TMPDIR/gh-aw-npm-cache"`. See `developer` skill. Report path denials; never retry outside the sandbox or via another tool.
+11. **Sandbox-compatible commands**: Use this worktree and `$TMPDIR` for scratch. Preserve provisioned cache variables; otherwise use `$TMPDIR` defaults for direct tools and `make`. See `developer` skill. Report path denials; never retry outside the sandbox or via another tool.
 
 ## Upstream-managed workflow sources (read-only in this repo)
 
@@ -42,14 +43,9 @@ Workflows that declare a `source:` frontmatter entry (for example `source: githu
 
 ## Lazy Skill Loading Policy
 
-Use skills only when the task requires specialized guidance. Do not pre-load every skill.
-
-All skills are local to this repository under `.github/skills/`. **NEVER** use GitHub Agent Finder (`agentfinder.github.com`) or any other remote skill discovery service to look for skills.
-
-When the relevant skill is not obvious, first discover candidates locally and then load only the minimal guidance needed:
-
-- Discover skills by listing or searching `.github/skills/*/SKILL.md` in this repository.
-- Use **skill fusion** after discovery: read only the specific skill sections or fragments needed instead of loading full skills broadly.
+Load only the skill guidance the task requires. If the route is unclear,
+search `.github/skills/*/SKILL.md` locally, then read only relevant sections.
+Never use GitHub Agent Finder (`agentfinder.github.com`) or other remote skill discovery.
 
 ### Skill routes
 
@@ -58,6 +54,8 @@ Paths below are relative to `.github/skills/`; load only the matching `SKILL.md`
 | Task | Skill directory |
 |---|---|
 | Workflow create/update/debug/upgrade | `agentic-workflows` |
+| Repo Factory bootstrap (interactive/auto) | `agentic-workflows`, then `.github/aw/repo-factory.md` |
+| Choose an agentic engine and inference | `agentic-engine` |
 | Engineering conventions and validation commands | `developer` |
 | Code organization, WASM stubs, string patterns | `developer-code-organization` |
 | Template injection, shell safety, supply chain | `developer-security` |
@@ -67,6 +65,7 @@ Paths below are relative to `.github/skills/`; load only the matching `SKILL.md`
 | Error handling/recovery | `error-recovery-patterns` |
 | GitHub MCP usage | `github-mcp-server` |
 | Issue/PR/workflow/discussion/label queries | matching `github-*-query` |
+| Verify or merge Dependabot npm updates through 1ES | `dependabot-1es` |
 | Workflow review: compile/scans/audit/optimization | `review-agentic-workflows` |
 | Documentation | `documentation` |
 | Issue/comment/review Markdown | `issue-markdown` |

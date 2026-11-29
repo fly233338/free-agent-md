@@ -2,12 +2,6 @@
   "full_name": "addyosmani/agent-skills",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "eb07f19f52c2669f2364897aaa293e2aaddd7b1c",
-      "pushed_at": "2026-10-29T05:06:58Z",
-      "stars": 111843
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "8bfcc1f9916f2eea55494d8c1fa7f4bde867dd9e",
       "pushed_at": "2026-10-31T06:40:29Z",
@@ -180,6 +174,12 @@
       "commit_sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "pushed_at": "2026-11-24T07:11:17Z",
       "stars": 120867
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "pushed_at": "2026-11-24T07:11:17Z",
+      "stars": 121157
     }
   ],
   "repo_id": 1158722119

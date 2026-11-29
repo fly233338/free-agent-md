@@ -2,12 +2,6 @@
   "full_name": "nodejs/node",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "a7d819a6ce2556add080ca76e6b86db27e21a986",
-      "pushed_at": "2026-10-30T09:54:05Z",
-      "stars": 123095
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "d44625a4b80c672215b469906ce583ce7eeeebaf",
       "pushed_at": "2026-10-31T05:16:01Z",
@@ -180,6 +174,12 @@
       "commit_sha": "d3f854569bc1093087ab7989b636c43c0f936e43",
       "pushed_at": "2026-11-28T08:29:16Z",
       "stars": 123912
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "68fad2c12563c931a5cef57c6d5d7ea6a5593fee",
+      "pushed_at": "2026-11-29T09:55:27Z",
+      "stars": 124023
     }
   ],
   "repo_id": 27193779

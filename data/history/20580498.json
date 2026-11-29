@@ -2,12 +2,6 @@
   "full_name": "kubernetes/kubernetes",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "dd27dfa8cca09bc463fb5ca30e4566bed9bcaabf",
-      "pushed_at": "2026-10-30T09:19:42Z",
-      "stars": 128521
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "209a140de51eae5b6142b3b3c4c39dbd2ca4b882",
       "pushed_at": "2026-10-31T08:43:40Z",
@@ -180,6 +174,12 @@
       "commit_sha": "ce9710e510979a14cdbe27f70fd695cf5a703db7",
       "pushed_at": "2026-11-27T07:00:48Z",
       "stars": 129255
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "ce9710e510979a14cdbe27f70fd695cf5a703db7",
+      "pushed_at": "2026-11-27T07:00:48Z",
+      "stars": 129346
     }
   ],
   "repo_id": 20580498

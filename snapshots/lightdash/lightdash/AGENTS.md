@@ -30,6 +30,7 @@ These live next to the code and load when Claude works there. Read the linked fi
 - **LIGHTDASH_SECRET-derived state** must register for rotation; see `packages/backend/AGENTS.md`.
 - **Slugs and uuid-or-slug params**: rules in `packages/backend/AGENTS.md`.
 - **Native warehouse types** that `DimensionType` collapses (e.g. BigQuery `DATETIME` vs `TIMESTAMP`): see `packages/warehouses/src/warehouseClients/AGENTS.md`.
+- **Testing live data sources**: use Hydra, the integration with seeded data, no credentials and no vendor behind it; see `packages/backend/src/services/QuerySourceService/live/integrations/hydra/AGENTS.md`.
 
 ## Architecture
 
@@ -62,6 +63,7 @@ When the backend creates a presigned URL for browser-direct upload, it uses `S3_
 
 -   Assume the dev-server is always running and watching source files; a separate `api-routes-watch` process regenerates TSOA routes when controllers change, so backend and generated-route changes reload the API automatically.
 -   Always use package-specific commands for faster linting/typechecking/testing.
+-   After changing an exported `@lightdash/common` type, typecheck every dependent: `pnpm -F '...@lightdash/common' typecheck` covers `api-tests`, `e2e`, `cli` and `query-sdk` too.
 
 **Code Quality:**
 
@@ -171,6 +173,9 @@ pnpm -F backend rollback-last
 ## Feature flags
 
 Before adding or changing a feature flag, read [docs/feature-flags.md](docs/feature-flags.md).
+To put a live data source integration behind a flag, follow
+[Live data source integrations](docs/feature-flags.md#live-data-source-integrations):
+add a `FeatureFlags` value and set `featureFlag` on its catalog entry, nothing else.
 Use `FeatureFlagModel.get` / `FeatureFlagService.get` in backend services and
 `useServerFeatureFlag` in the frontend. Do not create an ENV-only or `NODE_ENV`
 rollout gate: the shared resolver supports Console database overrides and
@@ -218,13 +223,13 @@ refresh/restart behavior, and remove temporary ENV overrides after rollout.
 
 ## Authorization & Custom Roles
 
-**When adding or changing a permission scope, use the `ld-permissions` skill** — it has the full checklist of ability layers to update (forgetting `serviceAccountAbility.ts` breaks CI/CD pipelines).
+**When adding a permission scope, also update `packages/common/src/authorization/serviceAccountAbility.ts`** — forgetting it breaks CI/CD pipelines.
 
 **Important behavior:**
 
 -   CASL abilities are **additive** - org-level permissions cannot be revoked by project-level custom roles
 -   If a permission should be restrictable via custom roles, do NOT add it to org-level developer/editor abilities
--   **Changing the scope vocabulary (rename / split / merge / remove) requires a Knex migration against `scoped_roles`** — custom roles persist scope names as strings and do not auto-update. See the `ld-permissions` skill for the migration checklist and patterns.
+-   **Changing the scope vocabulary (rename / split / merge / remove) requires a Knex migration against `scoped_roles`** — custom roles persist scope names as strings and do not auto-update.
 -   **Embed capabilities are scopes, not JWT flags**: gate new embedded features with an embed scope on the embed's write actor (user or service account), never a new boolean on the JWT `content`. See `packages/common/src/authorization/AGENTS.md`.
 
 ## TypeScript Project References
@@ -330,7 +335,7 @@ examples are in [docs/white-label-copy.md](docs/white-label-copy.md).
 
 ## Development Troubleshooting
 
--   If there are issues running dbt, make sure `./venv` has dbt-core and dbt-postgres installed and is built with `python3.11` (dbt-core 1.7 imports `distutils`, removed in Python 3.12); `scripts/dev-fast-start.sh` is the source of truth and rebuilds a venv that cannot import `distutils`.
+-   If there are issues running dbt, make sure `./venv` has dbt-core and dbt-postgres installed and is built with `python3.11` (dbt-core 1.7 imports `distutils`, removed in Python 3.12). Rebuild a venv that cannot import `distutils`.
 -   TS6305, `Cannot find module` from a workspace package, or `oxlint: command not found` (fresh worktree, or a rebase that changed `pnpm-lock.yaml`): run `scripts/t3-setup-worktree.sh` to install and build dependency packages. T3 runs it in the background on worktree creation (`t3.json`); while `pgrep -f t3-setup-worktree` finds it, wait for it instead.
 
 ## Checking the local database for debugging
@@ -377,11 +382,7 @@ The VM startup update script only refreshes Node deps and the dbt venv. Docker, 
    sudo dockerd > /tmp/dockerd.log 2>&1 &
    ```
    Wait a few seconds, then confirm with `docker info`. `docker` works without `sudo` (the `ubuntu` user is in the `docker` group). Docker is configured with the `fuse-overlayfs` storage driver and `containerd-snapshotter` disabled (`/etc/docker/daemon.json`) — required for Docker 29 in this nested-container VM.
-2. Run the canonical, idempotent bootstrap:
-   ```bash
-   ./scripts/dev-fast-start.sh
-   ```
-   It claims a port slot, starts the shared + instance Docker services (Postgres, MinIO, headless-browser, mailpit, nats), reconciles `.env.development.local`, runs migrations, seeds Lightdash + the jaffle-shop dbt demo, starts PM2, and blocks until `GET /api/v1/health` returns 200. On a snapshotted VM the DB bootstraps from a base volume, so it finishes in a few minutes. It ends with a `READY:` line listing the URLs.
+2. Start the stack with the Docker compose setup in `.github/CONTRIBUTING.md`. It runs migrations and seeds Lightdash and the jaffle-shop dbt demo. Wait until `GET /api/v1/health` returns 200.
 
 Default instance URLs: frontend http://localhost:3000, API http://localhost:8080. Test login: `demo@lightdash.com` / `demo_password!` (seeded "Jaffle shop" project). Mailpit UI: http://localhost:8025.
 

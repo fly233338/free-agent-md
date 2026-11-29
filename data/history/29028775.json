@@ -2,12 +2,6 @@
   "full_name": "react/react-native",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "54905a20063124919efb0127fe65fecfd8d62d1d",
-      "pushed_at": "2026-10-30T09:43:04Z",
-      "stars": 126828
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "d4fee6d9837c1044ce88d5eae54d948008d4c128",
       "pushed_at": "2026-10-31T07:24:30Z",
@@ -180,6 +174,12 @@
       "commit_sha": "94aee19ac970738bb3740af49295f42cea8c19e2",
       "pushed_at": "2026-11-28T06:30:35Z",
       "stars": 127015
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "51ac72763683923a52bee79686ba2c9ac3338285",
+      "pushed_at": "2026-11-29T09:00:23Z",
+      "stars": 127025
     }
   ],
   "repo_id": 29028775

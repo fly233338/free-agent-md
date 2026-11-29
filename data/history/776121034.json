@@ -2,12 +2,6 @@
   "full_name": "BasedHardware/omi",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "56265ae21055697b28e10f2dc94797c99c8fe776",
-      "pushed_at": "2026-10-30T10:07:01Z",
-      "stars": 13859
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "389a36a274df7b03a9d867cbffef56eb26b63f2c",
       "pushed_at": "2026-11-02T11:18:53Z",
@@ -42,6 +36,12 @@
       "commit_sha": "bf9fad6cb3d565c8bdac8ba8c7cbae6b81d2ee75",
       "pushed_at": "2026-11-28T11:46:29Z",
       "stars": 14045
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "25446cf45adb1fba72677ec032acdce71e168bbc",
+      "pushed_at": "2026-11-29T12:04:05Z",
+      "stars": 14049
     }
   ],
   "repo_id": 776121034

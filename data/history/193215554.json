@@ -2,12 +2,6 @@
   "full_name": "n8n-io/n8n",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "1471734b444ce9906125a7964ba839b72a4aea70",
-      "pushed_at": "2026-10-30T10:07:21Z",
-      "stars": 209094
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "61055d5cfd6a01b667c73a574cbd2be6d2ab58d0",
       "pushed_at": "2026-10-31T09:37:36Z",
@@ -180,6 +174,12 @@
       "commit_sha": "aaa20d138d48f21b0d82bb2547098782a0f19c45",
       "pushed_at": "2026-11-28T11:43:04Z",
       "stars": 212342
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "c2a0add9aa012924e151595afc0aa545febe4e1d",
+      "pushed_at": "2026-11-29T11:52:34Z",
+      "stars": 212430
     }
   ],
   "repo_id": 193215554

@@ -2,12 +2,6 @@
   "full_name": "sbt/sbt",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "724b4fb1844a6ab30881a3978e4a4d947cd79532",
-      "pushed_at": "2026-10-30T03:44:42Z",
-      "stars": 4951
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "9d7b2580d437f0c97ef4f9dec3cc35725b7d1b8f",
       "pushed_at": "2026-10-30T21:55:34Z",
@@ -179,6 +173,12 @@
       "checked_at": "2026-11-28T11:54:55Z",
       "commit_sha": "6f97edacc579d20f9df0598f9f6a45eaa15d3e1a",
       "pushed_at": "2026-11-28T02:48:02Z",
+      "stars": 4960
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "832b6c3b44775761596d6d5c4aa7528cb9fe627e",
+      "pushed_at": "2026-11-29T02:01:08Z",
       "stars": 4960
     }
   ],

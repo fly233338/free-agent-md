@@ -2,12 +2,6 @@
   "full_name": "aipoch/open-science",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "2eae426f7a90ac2d592cf20358ad4520b0c100a1",
-      "pushed_at": "2026-10-30T10:06:21Z",
-      "stars": 5401
-    },
-    {
       "checked_at": "2026-11-11T11:05:45Z",
       "commit_sha": "3a4f34d7af5b2ece766b806d7d33a6acf2cb6083",
       "pushed_at": "2026-11-11T11:04:24Z",
@@ -18,6 +12,12 @@
       "commit_sha": "aa13be9a603ac6b37b537a552428d9e3e7d95527",
       "pushed_at": "2026-11-21T11:14:31Z",
       "stars": 5557
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "26543d4af86dcd426fe6421c1fb23440fbc2ba9a",
+      "pushed_at": "2026-11-29T11:46:54Z",
+      "stars": 5593
     }
   ],
   "repo_id": 1287804060

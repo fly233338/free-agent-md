@@ -2,12 +2,6 @@
   "full_name": "paperclipai/paperclip",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "8035f8b245fddeda5857a2248688eaac7c6051e6",
-      "pushed_at": "2026-10-30T10:04:24Z",
-      "stars": 108821
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "322fa6b65cc707a726d50d84ce72aeb6282aa59e",
       "pushed_at": "2026-10-31T09:39:37Z",
@@ -180,6 +174,12 @@
       "commit_sha": "9c1fd24642b7a3315070a123dd5f5a2696995d24",
       "pushed_at": "2026-11-28T09:46:23Z",
       "stars": 117700
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "629281b1e8a4bae014d682a99aa6cd790508414d",
+      "pushed_at": "2026-11-29T07:27:28Z",
+      "stars": 118060
     }
   ],
   "repo_id": 1170821064

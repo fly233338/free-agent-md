@@ -2,12 +2,6 @@
   "full_name": "microsoft/vscode",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "e24589266f28df61c7b35384ba3faaadcbdf8849",
-      "pushed_at": "2026-10-30T10:07:32Z",
-      "stars": 194365
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "97d01924531421f671b69342f629ba0f9f0f1e2e",
       "pushed_at": "2026-10-31T09:08:18Z",
@@ -180,6 +174,12 @@
       "commit_sha": "4d934bdce209899be06748e06c7b83347c677a38",
       "pushed_at": "2026-11-28T11:49:16Z",
       "stars": 195702
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "03643810775dbd9182e542164153de9cd1cc2e3e",
+      "pushed_at": "2026-11-29T11:58:42Z",
+      "stars": 195828
     }
   ],
   "repo_id": 41881900

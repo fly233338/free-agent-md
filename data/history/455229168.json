@@ -2,12 +2,6 @@
   "full_name": "immich-app/immich",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "32b137ab3713545324873f552adb51b9ef2aecde",
-      "pushed_at": "2026-10-30T09:56:39Z",
-      "stars": 117667
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "3184b1532fd74a0b777207f8a86e9efe7dafce65",
       "pushed_at": "2026-10-30T23:51:38Z",
@@ -180,6 +174,12 @@
       "commit_sha": "24f34078cf61af0ba098fac691fb50131a26cdad",
       "pushed_at": "2026-11-28T11:38:57Z",
       "stars": 120314
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "b4b0f78a5955200a0cbb0c210abed17579f74695",
+      "pushed_at": "2026-11-29T11:27:38Z",
+      "stars": 120411
     }
   ],
   "repo_id": 455229168

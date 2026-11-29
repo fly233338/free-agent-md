@@ -2,12 +2,6 @@
   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "28b3b8dee8c976df4fa3e94aed4e092ad43fcb03",
-      "pushed_at": "2026-10-26T10:07:28Z",
-      "stars": 142760
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "9a3f14f7423037ccb8feeb4fee7482291b9c820e",
       "pushed_at": "2026-10-30T19:08:34Z",
@@ -180,6 +174,12 @@
       "commit_sha": "11ca2b3bdd555649f278ee348c32a9302b24dcf1",
       "pushed_at": "2026-11-27T07:07:41Z",
       "stars": 155380
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "968fb3156775cd86f2b2be8652fa25971b9ecacd",
+      "pushed_at": "2026-11-28T22:04:38Z",
+      "stars": 155743
     }
   ],
   "repo_id": 1106996539

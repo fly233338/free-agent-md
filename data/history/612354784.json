@@ -2,12 +2,6 @@
   "full_name": "ggml-org/llama.cpp",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "d63fbfe794b62990086043fa9e05fd6e8367b4d6",
-      "pushed_at": "2026-10-30T09:56:54Z",
-      "stars": 132819
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "0ec4027a2a0183de87c007069adddc06e665f7de",
       "pushed_at": "2026-10-31T06:57:32Z",
@@ -180,6 +174,12 @@
       "commit_sha": "16973692154704aff30c0441d2a6946ba461cece",
       "pushed_at": "2026-11-28T11:47:39Z",
       "stars": 136466
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "db1165480c214ae0634bb6ad8a6ddc3783f6022b",
+      "pushed_at": "2026-11-29T09:41:50Z",
+      "stars": 136576
     }
   ],
   "repo_id": 612354784

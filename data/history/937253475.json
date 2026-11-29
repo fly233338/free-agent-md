@@ -2,12 +2,6 @@
   "full_name": "anthropics/claude-code",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "b3f291d131924810e2b7713ededc144843a229d5",
-      "pushed_at": "2026-10-30T01:06:26Z",
-      "stars": 153910
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "80c6959d28c4c30ecd14fc1cdf172f19d9adad81",
       "pushed_at": "2026-10-31T01:01:35Z",
@@ -180,6 +174,12 @@
       "commit_sha": "92f0be47475bc11c6bee9ed02610383044b05bfe",
       "pushed_at": "2026-11-28T09:24:06Z",
       "stars": 157358
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "800e2c8990021dda6a58efbdd7245abd2282b2fb",
+      "pushed_at": "2026-11-29T10:21:09Z",
+      "stars": 157459
     }
   ],
   "repo_id": 937253475

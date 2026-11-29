@@ -2,12 +2,6 @@
   "full_name": "manaflow-ai/cmux",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "a932e60507c66ebff7104c8af74e946721eaf42e",
-      "pushed_at": "2026-10-30T10:08:16Z",
-      "stars": 28612
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "16722fe9db4a61d447fac2721a88650434b65264",
       "pushed_at": "2026-10-31T09:44:17Z",
@@ -60,6 +54,12 @@
       "commit_sha": "021e8a7ff559c77f3ff91333adcc393d64829509",
       "pushed_at": "2026-11-28T11:54:32Z",
       "stars": 29003
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "efece3a2e979774fea83d811b188ea40ca8a285e",
+      "pushed_at": "2026-11-29T12:03:58Z",
+      "stars": 29002
     }
   ],
   "repo_id": 1144115288

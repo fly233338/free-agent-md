@@ -2,12 +2,6 @@
   "full_name": "anomalyco/opencode",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "92b2ca0dd727942e00aba3523ed141d53e78ea28",
-      "pushed_at": "2026-10-30T09:55:52Z",
-      "stars": 223165
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "6c24ec953200c59f4b044ca70f9c549da35c6608",
       "pushed_at": "2026-10-31T09:04:34Z",
@@ -180,6 +174,12 @@
       "commit_sha": "2204311ec6e966db8d67988ab3638ad95a811a46",
       "pushed_at": "2026-11-28T10:42:45Z",
       "stars": 229706
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "1564bd56ea7e733e98f5a017aa9eb63d92e9f472",
+      "pushed_at": "2026-11-29T10:15:09Z",
+      "stars": 229905
     }
   ],
   "repo_id": 975734319

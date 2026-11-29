@@ -2,12 +2,6 @@
   "full_name": "rust-lang/rust",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "92b5b8c87c61b20adc9001b41baf587634a74734",
-      "pushed_at": "2026-10-30T07:48:19Z",
-      "stars": 120830
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "92b5b8c87c61b20adc9001b41baf587634a74734",
       "pushed_at": "2026-10-31T07:53:47Z",
@@ -180,6 +174,12 @@
       "commit_sha": "d5bb9f808cf00108e41418b98a11851975e052f9",
       "pushed_at": "2026-11-28T11:18:05Z",
       "stars": 122438
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "2860a8a2f8a0b52f22ec181857c1698cf076afb0",
+      "pushed_at": "2026-11-29T11:48:24Z",
+      "stars": 122564
     }
   ],
   "repo_id": 724712

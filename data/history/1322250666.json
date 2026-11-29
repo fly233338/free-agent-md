@@ -2,12 +2,6 @@
   "full_name": "boykopovar/AnyPS5",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "a5939f10a85fdbcd3e0fe75e5eea278f4fe3e52a",
-      "pushed_at": "2026-10-30T10:06:51Z",
-      "stars": 49667
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "d5ec8e6575be37f4340ded9c64c51b1d07076b51",
       "pushed_at": "2026-11-01T10:24:49Z",
@@ -120,6 +114,12 @@
       "commit_sha": "a3f8ec4e0c09205b98a5afdb673bdb62c03f2385",
       "pushed_at": "2026-11-26T12:44:35Z",
       "stars": 61624
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "afc754e4c22066a14f822498809f53e411f9c24d",
+      "pushed_at": "2026-11-29T12:04:00Z",
+      "stars": 63195
     }
   ],
   "repo_id": 1322250666

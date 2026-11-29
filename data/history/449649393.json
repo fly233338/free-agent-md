@@ -2,12 +2,6 @@
   "full_name": "keploy/keploy",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "268e5ab9e3e5628a6711573b07494b5e9e63dc6b",
-      "pushed_at": "2026-10-30T10:07:59Z",
-      "stars": 18912
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "78c77879d691c96de9740939fcbf47294034cf3d",
       "pushed_at": "2026-11-01T10:32:31Z",
@@ -36,6 +30,12 @@
       "commit_sha": "bdcb8de397bb85af14661ef3753441966a2a0078",
       "pushed_at": "2026-11-20T11:42:41Z",
       "stars": 19890
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "35f0a4d098fc581e076f5db4ac933f1818b70eee",
+      "pushed_at": "2026-11-29T11:46:16Z",
+      "stars": 20043
     }
   ],
   "repo_id": 449649393

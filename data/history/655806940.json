@@ -2,12 +2,6 @@
   "full_name": "microsoft/generative-ai-for-beginners",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "5abe9a529a8092d6888f01f285f88ee7d0477c4d",
-      "pushed_at": "2026-10-29T12:12:03Z",
-      "stars": 122454
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "30621ff0cf7c8fb21d1806c9883ae45224770c72",
       "pushed_at": "2026-10-31T04:53:59Z",
@@ -180,6 +174,12 @@
       "commit_sha": "e45c369a8c76bdae831cb5a172d36a6a0fc3a6a2",
       "pushed_at": "2026-11-26T03:43:40Z",
       "stars": 124466
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "e45c369a8c76bdae831cb5a172d36a6a0fc3a6a2",
+      "pushed_at": "2026-11-26T03:43:40Z",
+      "stars": 124519
     }
   ],
   "repo_id": 655806940

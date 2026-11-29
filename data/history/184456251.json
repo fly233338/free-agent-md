@@ -2,12 +2,6 @@
   "full_name": "microsoft/PowerToys",
   "points": [
     {
-      "checked_at": "2026-10-30T10:08:14Z",
-      "commit_sha": "397c491b4ff60ba3263e3f4eedbe1783413c35e2",
-      "pushed_at": "2026-10-30T08:53:28Z",
-      "stars": 140267
-    },
-    {
       "checked_at": "2026-10-31T09:44:15Z",
       "commit_sha": "5ce7acee5356814f1fbd8e8b8fd27b95c11a6def",
       "pushed_at": "2026-10-31T06:34:46Z",
@@ -180,6 +174,12 @@
       "commit_sha": "abe9f4ebc6535ea71cf13c20c3ffba59f1505530",
       "pushed_at": "2026-11-28T02:00:42Z",
       "stars": 141494
+    },
+    {
+      "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "abe9f4ebc6535ea71cf13c20c3ffba59f1505530",
+      "pushed_at": "2026-11-29T04:06:29Z",
+      "stars": 141534
     }
   ],
   "repo_id": 184456251
