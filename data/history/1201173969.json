@@ -2,12 +2,6 @@
   "full_name": "JuliusBrussee/caveman",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
-      "pushed_at": "2026-10-31T07:22:04Z",
-      "stars": 116413
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "9b68f7ed12b05e7efaff18e65c5a3fc2849fd0a4",
       "pushed_at": "2026-11-01T07:22:28Z",
@@ -180,6 +174,12 @@
       "commit_sha": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e",
       "pushed_at": "2026-11-29T11:20:50Z",
       "stars": 123615
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "41d4d9afb04a62a4ced3285326998b44895493b1",
+      "pushed_at": "2026-11-30T06:19:05Z",
+      "stars": 123850
     }
   ],
   "repo_id": 1201173969

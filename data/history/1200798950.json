@@ -2,12 +2,6 @@
   "full_name": "withcoral/coral",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "0fe4ce78dd6078141dc6ad8d1244b1e7276c2d66",
-      "pushed_at": "2026-10-31T08:26:54Z",
-      "stars": 4941
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "6bebd6571ebe572d6de72176e0473be48c7bbe88",
       "pushed_at": "2026-10-31T20:37:45Z",
@@ -102,6 +96,12 @@
       "commit_sha": "bbb8a8497a4ca95e1ce6c4a24387167f5ff832b9",
       "pushed_at": "2026-11-16T11:24:25Z",
       "stars": 4935
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "aeaed13648888c570bc840e950a130616b2f5f8e",
+      "pushed_at": "2026-11-30T13:40:55Z",
+      "stars": 5033
     }
   ],
   "repo_id": 1200798950

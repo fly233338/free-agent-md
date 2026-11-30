@@ -1,8 +1,8 @@
 # sbt/sbt instruction files
 
-Upstream: [sbt/sbt](https://github.com/sbt/sbt) · License: `Apache-2.0` · Commit: `832b6c3b44775761596d6d5c4aa7528cb9fe627e`
+Upstream: [sbt/sbt](https://github.com/sbt/sbt) · License: `Apache-2.0` · Commit: `f83692746af07fe49652a212e3572bfc9e280ab9`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/sbt/sbt/AGENTS.md) | [Source](https://github.com/sbt/sbt/blob/832b6c3b44775761596d6d5c4aa7528cb9fe627e/AGENTS.md) | `12dccd2bb5d85fde480e5baca739f1c0170919935d0dc9f56c9a9d168828bfc8` | 3,830 B |
-| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/sbt/sbt/CLAUDE.md) | [Source](https://github.com/sbt/sbt/blob/832b6c3b44775761596d6d5c4aa7528cb9fe627e/CLAUDE.md) | `12dccd2bb5d85fde480e5baca739f1c0170919935d0dc9f56c9a9d168828bfc8` | 3,830 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/sbt/sbt/AGENTS.md) | [Source](https://github.com/sbt/sbt/blob/f83692746af07fe49652a212e3572bfc9e280ab9/AGENTS.md) | `eff01aa23da5a5dd6a9b66462880e5529fae328992aeb0d7abb30a3765a3e755` | 3,726 B |
+| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/sbt/sbt/CLAUDE.md) | [Source](https://github.com/sbt/sbt/blob/f83692746af07fe49652a212e3572bfc9e280ab9/CLAUDE.md) | `eff01aa23da5a5dd6a9b66462880e5529fae328992aeb0d7abb30a3765a3e755` | 3,726 B |

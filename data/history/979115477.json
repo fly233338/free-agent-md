@@ -2,12 +2,6 @@
   "full_name": "bytedance/deer-flow",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "793d1edabce0fa1551572d4ba2ebc2d5c02dcc31",
-      "pushed_at": "2026-10-31T09:34:49Z",
-      "stars": 84751
-    },
-    {
       "checked_at": "2026-11-12T11:24:34Z",
       "commit_sha": "eb97327ddf80a95131065597bac19d64af47cfc4",
       "pushed_at": "2026-11-12T11:23:44Z",

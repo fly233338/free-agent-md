@@ -2,12 +2,6 @@
   "full_name": "openclaw/openclaw",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "d27a8c9d9fec49a81084993bf16c3fefc4efd508",
-      "pushed_at": "2026-10-31T09:43:31Z",
-      "stars": 393514
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "8559afa2227a42a251f10dcf80fd897c18786a7e",
       "pushed_at": "2026-11-01T10:33:50Z",
@@ -180,6 +174,12 @@
       "commit_sha": "361a94c8053b1f579175279c92423952fae6e099",
       "pushed_at": "2026-11-29T12:03:58Z",
       "stars": 395424
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "6f9fb0dc723eeea98dde6f0171be63c1b9e64c9c",
+      "pushed_at": "2026-11-30T13:51:50Z",
+      "stars": 395460
     }
   ],
   "repo_id": 1103012935

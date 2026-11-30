@@ -2,12 +2,6 @@
   "full_name": "NousResearch/hermes-agent",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "f0888d77bf606ea5c96738d4deecbc0503f96bb1",
-      "pushed_at": "2026-10-31T09:39:49Z",
-      "stars": 258993
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "a4994d4ead8f9c915b485cec5689909b349a49df",
       "pushed_at": "2026-11-01T06:44:06Z",
@@ -180,6 +174,12 @@
       "commit_sha": "0e389af6fa8095b2da4e2e948271154f8eced678",
       "pushed_at": "2026-11-29T12:00:18Z",
       "stars": 266887
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "084fe447a30a21d575379db610f5c5af44983c5b",
+      "pushed_at": "2026-11-30T13:51:08Z",
+      "stars": 267170
     }
   ],
   "repo_id": 1024554267

@@ -2,12 +2,6 @@
   "full_name": "f/prompts.chat",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "b09880e229d2f091ffa2254bc187532fb8980f9b",
-      "pushed_at": "2026-10-31T07:30:56Z",
-      "stars": 175357
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "25f9e4c4cd2e583680ce7d38da173228e483f87f",
       "pushed_at": "2026-11-01T09:59:19Z",
@@ -180,6 +174,12 @@
       "commit_sha": "2d0597b2fecdeb0a967c13e26b810fcdd986ba69",
       "pushed_at": "2026-11-29T03:12:54Z",
       "stars": 178831
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "9dcaad28b1b4d6cbb4921d27c9c3f669e73d07a8",
+      "pushed_at": "2026-11-30T03:15:19Z",
+      "stars": 178933
     }
   ],
   "repo_id": 574523116

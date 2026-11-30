@@ -45,6 +45,10 @@ Memory, and Voice services.
 - `apps/teamhub-cli`: standalone Agent CLI calling TeamHub business APIs directly
   through the client generated from `teamhub-agent-api`; it owns its command
   schemas and host file helpers.
+- `apps/chrome-extension`: Manifest V3 Chrome extension connecting the owner's
+  everyday Chrome to the Local Computer Daemon via Native Messaging and
+  Playwright's loopback CDP relay, with per-session tab isolation and an
+  in-page visual overlay and virtual cursor.
 - `contracts`: authoritative cross-process OpenAPI and generated Go/TypeScript modules.
 - `packages/document-model`: shared Room Document schema inspection and deterministic state helpers.
 - `packages/service-kit`: shared isomorphic guards and helpers (`@linger/service-kit`) and the Node JSON logger and SHA-256 helper (`@linger/service-kit/node`).

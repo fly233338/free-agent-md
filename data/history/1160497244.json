@@ -2,12 +2,6 @@
   "full_name": "floci-io/floci",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "7f785fdc4cd618fbf404e2f3aa7ef77a772b1549",
-      "pushed_at": "2026-10-31T09:37:50Z",
-      "stars": 27402
-    },
-    {
       "checked_at": "2026-11-16T11:33:53Z",
       "commit_sha": "bd3431283b51c5910962ebd517f99d70edc7216d",
       "pushed_at": "2026-11-16T11:27:44Z",
@@ -18,6 +12,12 @@
       "commit_sha": "4c0f8237f696385b30929d586421728e172e9435",
       "pushed_at": "2026-11-19T11:44:46Z",
       "stars": 31942
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "cd7017c6a58ebf6978634edc898c21d032d14579",
+      "pushed_at": "2026-11-30T13:47:07Z",
+      "stars": 32221
     }
   ],
   "repo_id": 1160497244

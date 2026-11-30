@@ -2,12 +2,6 @@
   "full_name": "python/cpython",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "b84e0b7ce05f71de1dd017c899ba3a3d81fbdc0a",
-      "pushed_at": "2026-10-31T09:40:30Z",
-      "stars": 77733
-    },
-    {
       "checked_at": "2026-11-22T11:34:16Z",
       "commit_sha": "436d791c26de90e38ee1734a42534594f6a56e98",
       "pushed_at": "2026-11-22T11:32:16Z",

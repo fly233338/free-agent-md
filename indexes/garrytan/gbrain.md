@@ -1,8 +1,8 @@
 # garrytan/gbrain instruction files
 
-Upstream: [garrytan/gbrain](https://github.com/garrytan/gbrain) · License: `MIT` · Commit: `a75fb7c6ae5404582e9396efba8209f21d46978c`
+Upstream: [garrytan/gbrain](https://github.com/garrytan/gbrain) · License: `MIT` · Commit: `2370a6b0d9ebb90928d33be920cc15186d279db7`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/garrytan/gbrain/AGENTS.md) | [Source](https://github.com/garrytan/gbrain/blob/a75fb7c6ae5404582e9396efba8209f21d46978c/AGENTS.md) | `236f848e8f4520b7e0db04adfbcd256c846303d30eabfe6115eb54e0a5c1938d` | 30,466 B |
-| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/garrytan/gbrain/CLAUDE.md) | [Source](https://github.com/garrytan/gbrain/blob/a75fb7c6ae5404582e9396efba8209f21d46978c/CLAUDE.md) | `b7d2c7e7cc6610f43f1c5e25752fbba6851cb900ad414e73c674a261f2a0162e` | 34,964 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/garrytan/gbrain/AGENTS.md) | [Source](https://github.com/garrytan/gbrain/blob/2370a6b0d9ebb90928d33be920cc15186d279db7/AGENTS.md) | `67156182a279c0f104c5ca29c5a21a40a3571c9703eae5303b22a18bffd58a49` | 30,590 B |
+| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/garrytan/gbrain/CLAUDE.md) | [Source](https://github.com/garrytan/gbrain/blob/2370a6b0d9ebb90928d33be920cc15186d279db7/CLAUDE.md) | `52bb9495b7b01a89bceeaf922f083015de38532b085f32d38e546c99b6546c47` | 34,997 B |

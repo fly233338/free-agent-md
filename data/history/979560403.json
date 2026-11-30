@@ -2,12 +2,6 @@
   "full_name": "superplanehq/superplane",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "153b09d39c6d50413dfcc6563873f340592585d0",
-      "pushed_at": "2026-10-31T09:37:12Z",
-      "stars": 8484
-    },
-    {
       "checked_at": "2026-11-18T11:51:11Z",
       "commit_sha": "b2f89f1f3ee14c451d7cba14504e7c0baf5e74c2",
       "pushed_at": "2026-11-18T11:39:51Z",
@@ -18,6 +12,12 @@
       "commit_sha": "905f174a09ebf69e17ca1ec8639df92cd2f341bf",
       "pushed_at": "2026-11-26T12:34:34Z",
       "stars": 10135
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "c0c4827bdf5bb33e2fa22c5e6268f5e2b5c40dd3",
+      "pushed_at": "2026-11-30T13:44:35Z",
+      "stars": 10248
     }
   ],
   "repo_id": 979560403

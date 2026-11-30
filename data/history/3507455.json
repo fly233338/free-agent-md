@@ -2,12 +2,6 @@
   "full_name": "lichess-org/lila",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "5a5a2842a16fca4c92c0004d55b0983875edc23d",
-      "pushed_at": "2026-10-31T09:35:23Z",
-      "stars": 18931
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "3a95330de16df994d1e36608e271e6ede12ace30",
       "pushed_at": "2026-11-01T10:22:01Z",

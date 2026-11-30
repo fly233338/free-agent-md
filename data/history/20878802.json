@@ -2,12 +2,6 @@
   "full_name": "protobuf-net/protobuf-net",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "521ad0bff9a02e1ba7fb81bea322e790ddc89162",
-      "pushed_at": "2026-10-30T15:13:29Z",
-      "stars": 4977
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "521ad0bff9a02e1ba7fb81bea322e790ddc89162",
       "pushed_at": "2026-10-30T15:13:29Z",
@@ -180,6 +174,12 @@
       "commit_sha": "d3112d3a3f8e9506edaafa93e869da2de3085180",
       "pushed_at": "2026-11-27T15:00:00Z",
       "stars": 4976
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "d3112d3a3f8e9506edaafa93e869da2de3085180",
+      "pushed_at": "2026-11-27T15:00:00Z",
+      "stars": 4977
     }
   ],
   "repo_id": 20878802

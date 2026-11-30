@@ -2,12 +2,6 @@
   "full_name": "garrytan/gstack",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "89f203300498596cfcee37017f9966af9b0ebc3a",
-      "pushed_at": "2026-10-31T09:44:06Z",
-      "stars": 138390
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "f739756389d1fa7ebca2a10d84c97c294bfea4c5",
       "pushed_at": "2026-11-01T10:32:52Z",
@@ -180,6 +174,12 @@
       "commit_sha": "e4a69b0b52ec875c17594be28ec7e1a5fd8b0781",
       "pushed_at": "2026-11-29T09:57:27Z",
       "stars": 142957
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "72eb8c3bb551ef44829173d2a48682c998e66b4e",
+      "pushed_at": "2026-11-30T13:51:50Z",
+      "stars": 143084
     }
   ],
   "repo_id": 1179264259

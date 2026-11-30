@@ -2,12 +2,6 @@
   "full_name": "vinta/awesome-python",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "732d4919babf0036d5bf38b4b4f79db186b7394b",
-      "pushed_at": "2026-10-29T12:38:48Z",
-      "stars": 331478
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "06aa4675c951395be40bdb50701f7f29e92cd9f7",
       "pushed_at": "2026-11-01T01:52:52Z",
@@ -180,6 +174,12 @@
       "commit_sha": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
       "pushed_at": "2026-11-28T23:04:26Z",
       "stars": 337858
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
+      "pushed_at": "2026-11-28T23:04:26Z",
+      "stars": 338099
     }
   ],
   "repo_id": 21289110

@@ -1,5 +1,5 @@
 {
-  "full_name": "NVIDIA/OpenShell",
+  "full_name": "ai-openshell/openshell",
   "points": [
     {
       "checked_at": "2026-11-12T11:24:34Z",
@@ -18,6 +18,12 @@
       "commit_sha": "ddcd0c53ade64651dea26561ed2705afc14ff8ad",
       "pushed_at": "2026-11-19T11:43:10Z",
       "stars": 21792
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "ee006bb8015b1451b696021d6bddaa9d725bd306",
+      "pushed_at": "2026-11-30T13:40:29Z",
+      "stars": 22062
     }
   ],
   "repo_id": 1166129534

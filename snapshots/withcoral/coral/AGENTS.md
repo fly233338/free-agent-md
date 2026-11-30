@@ -24,9 +24,39 @@
   ([ADR 0029](docs/adr/0029-mcp-requests-are-served-without-sessions-and-a-required-action-reaches-its-user-through-the-assistants-link.md)). Do
   not hold state between a client's requests in the Adapter, and do not send a
   client anything outside the response to its own request.
+- The Workspace, Catalog, Provider, Tool policy, authored Tool, Universal
+  Search, Run and Task errors each state the database error behind them
+  (`database_error`, `into_database_error`). The Provider, Tool policy,
+  authored Tool, Universal Search and Run errors also state the Workspace
+  refusal they wrap (`workspace_refusal`; `refusal` on
+  `coral_workspace::Error`). Each names every variant. Ask the error for
+  these facts; do not match its variants to find them, and give a new error
+  that another module wraps the same methods. A caller still matches the
+  outcomes of the call it made, and an Adapter reports a wrapped error as
+  that error's own mapper does.
+- A method whose change can conflict takes the etag its caller read as a
+  `coral_workspace::IfMatch` argument, and a Workspace administration method
+  that must not run twice takes a `coral_workspace::RequestId` argument
+  ([ADR 0039](docs/adr/0039-a-change-takes-its-precondition-as-an-argument-and-a-resources-version-lives-on-its-row.md)).
+  Do not carry either in `ChangeContext`, and do not make either optional. An
+  Adapter reads them with `IfMatch::parse` and `RequestId::parse`. A Provider
+  Publication keeps its own `coral_provider::ManagementRequestId`, which
+  replays the stored result. `IfMatch::any()` is compiled only under
+  `cfg(test)` and the `test-fixtures` feature, which only dev-dependencies
+  enable: a test whose subject is not the conflict check passes it.
+- The Coral process starts no V8 isolate. Compile and execute only through a
+  Run Executor (ADR 0027).
+- A change to the messages in `link.proto` (a comment or a format edit is
+  none) or to the Program Runtime Surface's `globals.json` raises
+  `PROTOCOL_LEVEL` by one over the last release, and takes the steps that the
+  Versions section of ADR 0027 gives a message, a field or a global.
+  `scripts/check-protocol-level.sh` checks the level.
 - Read process environment only at process bootstrap. Pass explicit values to
   domain code. The `env` Secret Store is the one exception: bootstrap hands it
   a reader, and it reads only under its guarded prefix (ADR 0036).
+- Bootstrap builds one `coral_db::Clock` (`Launcher::clock()`). Give a new
+  reader of the time that clock, not a `SystemClock` of its own, so that a
+  test can drive it. Code that only decides takes the instant from its caller.
 - A sweep, a check or a cleanup that the server runs on a cadence is a
   periodic pass. Its module exposes the pass as one function, and bootstrap
   schedules it with `Passes` (`crates/coral-app/src/bootstrap/periodic.rs`); do
@@ -43,7 +73,16 @@
   metric catalog, and export filtering in `coral-telemetry`. Domain modules own
   signal timing and record metrics through `coral_telemetry::metric`.
   Application bootstrap owns exporter configuration.
+- A Run Executor opens no span: Coral opens every span of a Run and of a
+  compile. A number that only a Run Executor knows is a metric that the Run
+  Executor records through its own exporter, not a new field on the link
+  (ADR 0027).
 - Keep generated files marked `linguist-generated` in `.gitattributes`.
+- A build that Coral publishes sets `RUSTY_V8_ARCHIVE_SHA256` to its target's
+  digest in `[workspace.metadata.v8-archive]` in `Cargo.toml`, so the v8
+  crate's build script rejects a downloaded V8 archive with another digest.
+  Desktop staging reads the table and `docker/Dockerfile` repeats its Linux
+  rows; give a new published build the same pin.
 
 ### Enterprise code in `ee/`
 
@@ -76,18 +115,26 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
   query expressions to domain callers.
 - Mark observable mutations with `Transaction::execute_change` in the owning
   repository (or through its existing lifecycle/Run evidence write). Reads, row
-  locks, and worker-lease renewals use `execute`, or `fetch_optional_returning`
-  for a lock that returns its row; they must not wake activity observers or Run
-  waits. Time-dependent visibility also needs an observation deadline.
+  holds (`fetch_optional_locked`), and worker-lease renewals (`execute`) must
+  not wake activity observers or Run waits. Time-dependent visibility also
+  needs an observation deadline.
+- A write that makes a Run wait for a take, such as an acceptance or a
+  put-back, rings `run_repository::QUEUE` with `Transaction::ring_on_commit`.
+  The take loop follows only that signal, so a Run whose write rings nothing
+  can wait up to the loop's backstop.
 - Open read-only work with `Database::begin_read_snapshot` and non-holding
   checks. `Database::begin` takes SQLite's write lock at `BEGIN`, so it waits
   behind every other writer.
+- A list that can grow without limit pages by a plain key in its owner, with
+  `coral_db::PageRequest` and `Page`; its cursor binds nothing
+  ([ADR 0037](docs/adr/0037-lists-page-by-a-plain-key.md)).
 - The Policy Enforcement Point and the held rechecks before it read the fact
   rows they never write (a Workspace, a Provider, a policy rule, an Account)
   with `RowLock::Shared`
   (`Transaction::fetch_optional_locked`; `coral_db::RowLock` documents what
-  each backend does). Other decisions still take the exclusive no-op `UPDATE`
-  hold on those rows; a row the transaction goes on to write always keeps it.
+  each backend does). Other decisions hold those rows with
+  `RowLock::Exclusive`, never a no-op `UPDATE`; a row the transaction goes on
+  to write is always held that way.
   A row that two shared-hold decisions may both create for the first time (an
   Account placeholder, a connection request) is inserted with
   `ON CONFLICT DO NOTHING` and reread, since no shared hold serializes its
@@ -97,65 +144,59 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
   across Members; the publish that moves its current revision and the removal
   that tombstones it hold the row exclusively. A Private Tool row keeps the
   exclusive hold: only its owner links it.
-- A waiting Invocation parks with its Run Owner and never polls or
-  subscribes to the change signal itself; the owner wakes it (the
-  Wake-ups bullet of
-  [ADR 0018](docs/adr/0018-run-owner-coordinates-each-run.md)). A
-  wake-up is a hint; the held recheck decides.
-- A nonterminal Run's row and Events are written only through its Run
-  Owner: the Program paths (Emissions, Logs, Invocation admission, held
-  rechecks, the Policy Enforcement Point, Invocation completion), the outside
-  requests (an approval decision, a cancellation) and the owner's timers
-  (the Run deadline, each Approval Request's and connection request's
-  deadline) alike. An Event is applied in owner memory, a row write is a
-  `ChunkWork` that joins the owner's chunk commit, and an intent (a
-  cancellation, the deadline) rides a chunk's head update or the owner's
-  terminal write; every chunk commit asserts the head the owner tracks in
-  memory. A timer is armed as an effect and fires as a message into the
-  owner's mailbox, so the clock never decides state outside the owner (ADR
-  0018): a Run's timeout and an Approval Request's expiry are decided in the
-  owner's pure `apply`, in mailbox order (when the timer fires, or first
-  when a decision, a cancel or the periodic precheck of parked waits applied
-  before it finds the deadline passed),
-  the owner's own writes read the
-  clock only for their own sample (the start mark, the terminal write and a
-  recovered owner's one chunk date a timeout they find passed; the Policy
-  Enforcement Point compares, at dispatch, an approved request's decision
-  time (the owner's sample when it applied the decision, not when its chunk
-  commits) with its deadline, contract line 3, and records no expiry),
-  and no chunk commit is predicated on the clock (contract line 5). Nothing
-  outside the owner compares `now` with those deadlines to write TimedOut
-  or Expired: readers show the recorded state beside the deadline. A
-  connection request is Account-owned and shared across Runs: the Account
-  module records its expiry when a holder reads it, and the owner's timer
-  only wakes the Invocations parked on it. Do not open a transaction that
-  holds the Run row from any of these paths, and do not write a nonterminal
-  Run's row from outside its owner. The one exception: the Coral Instance
-  that receives an outside request for a running Run (a decision on one of
-  its pending Approval Requests, or a cancellation while no termination is
-  recorded) inserts it into the Run's Run Inbox, and only the owner deletes
-  that row while the Run is nonterminal
-  ([ADR 0025](docs/adr/0025-outside-run-requests-reach-the-run-owner-through-the-run-inbox.md)). A Run whose owner retired or whose
-  Coral Instance is gone without ending it gets its owner back from the
-  expired-lease sweep (the Recovery section of ADR 0018); a panicked owner
-  task's supervisor ends its Run at once instead. Retention holds and
-  deletes terminal Runs only.
-  [ADR 0018](docs/adr/0018-run-owner-coordinates-each-run.md) and ADR 0025
-  have the request model (requests keyed by the entity they decide, the
-  first wins).
-- A Run Owner's write ends on the database's answer, never on the clock: an
+- A Run executes on a Run Executor over a Run stream
+  ([ADR 0027](docs/adr/0027-run-executors-compile-and-execute-programs.md)).
+  The Coral Instance that holds the stream hosts the Run's loop (the
+  `run_stream::run_loop` module of `coral-run`). The loop applies the stream's requests in number
+  order, commits each chunk under the claim and the head and marks it by its
+  commit time, and rebuilds a chunk on a head that another writer moved
+  under the claim, dropping the requests that writer committed. At the Run's
+  deadline, at a CPU or memory limit, or when its Program host is lost, it
+  commits what it applied, then ends the Run and its open Invocations in one
+  chunk, and only then does the stream hear of it. A reopen of the
+  stream starts a new loop, rebuilt from the ledger; the loop it replaces
+  rebuilds nothing, and its chunk is refused. A loop writes its Run only
+  while the row names its Coral Instance as the stream's holder. In the
+  Shutdown Drain, a loop dispatches no call the Program makes after the
+  drain starts, and once its Coral Instance holds no pull stream and no
+  dispatch is in flight, it detaches and ends the stream cleanly. At the
+  drain's length it moves the stream at once, and the Coral Instance the
+  stream reopens on ends the calls still in flight `indeterminate`. A local
+  child's stream can reopen only on its parent, so
+  its loop keeps dispatching through the drain, and at the drain's length
+  it ends the Run Interrupted, or TimedOut past its deadline.
+- A nonterminal Run has three writers: its loop, the Coral Instance that
+  receives an outside request for it (a decision on one of its Approval
+  Requests, or a cancellation), and the Run sweeper, one Coral Instance at a
+  time, elected by a lease row. Each writes under the claim and the head, so
+  the first commit wins: a receiver whose write found the head moved rereads
+  and retries a bounded number of times, then answers
+  `RunRequestNotYetRecorded`, which its caller retries. Each takes its rows in
+  one order: the Invocation and Approval Request rows, then the Run row;
+  none holds the Run row first. A loop learns of another writer only from
+  the Run's head, so give such a writer no side table to tell it. Only the
+  loop and the sweeper compare a clock with a deadline: the receiver records
+  a decision as made and a cancellation as Canceled. A waiting Invocation
+  parks with its loop and never polls or subscribes to the change signal
+  itself; its Coral Instance's wake-up reader wakes the loop, and the held
+  recheck decides. Readers show the recorded state beside a deadline and
+  never derive TimedOut or Expired from `now`. A connection request is
+  Account-owned: the Account module records its expiry when a holder reads
+  it, and the loop's timer only wakes the Invocations parked on it.
+  Retention holds and deletes terminal Runs only.
+- A Run write ends on the database's answer, never on the clock: an
   unanswered write (`Error::is_operational`: a lost connection, a session the
   database ended or refused, a pool timeout, a lock race) means a reread and
-  a retry with bounded backoff until the answer comes or the owner has
+  a retry with bounded backoff until the answer comes or the loop has
   retired, and a definite answer (a rejection, a claim mismatch, an ended
-  Run, a corrupt head) stops it; the Interrupted record alone retries every
-  answer but a claim mismatch or an ended Run. The worker lease is ownership
-  between Coral Instances, renewed by every commit: never write a Run whose live lease another Coral Instance
-  holds, except to insert an outside request into its Run Inbox.
-  The lease never ends a Run from inside its own Coral Instance. The owner's
-  own bounds do (suspect after one lease without a commit, self-interrupt
-  after three, constants in `crates/coral-run/src/execution.rs`), and the
-  supervisor of a panicked owner task writes the same one Interrupted chunk.
+  Run, a corrupt head) stops it. The loop's own end of its Run (at its
+  deadline, at a CPU or memory limit or a lost Program host, at the drain's
+  length for a local child, or on a reopen that finds its Principal gone or
+  its `Open` broken) alone retries every answer but a claim mismatch or an
+  ended Run. An end that reaches a loop whose commit was refused goes
+  through the terminal write instead, which stops on a definite answer and
+  leaves the Run to the sweeper. No write records a termination intent or
+  waits a grace: the chunk that decides a termination ends the Run.
 - A write to a source never touches the Universal Search tables, and they keep
   no foreign key to a source but the Workspace (the vector table keeps none).
   Notify `SearchIndex` after the commit with ids alone; its reconcile pass
@@ -165,14 +206,25 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
   exact rules: the caller that owns the transaction joins
   `coral_policy::remove_authored_tool_rules_in_transaction` with the removed
   Tools' keys.
+- A Provider Generation row is written once and never updated, and its id is
+  never reused: to change a catalog, publish a new Generation, in a migration
+  or a repair as in product code. `coral_catalog::SchemaGraphCache` relies on
+  it: a Coral Instance serves a Generation's parsed schema graph from memory
+  while the cache holds it, and never rereads the row to check it.
+- An instant is a `coral_db::UnixNanos` and a span is a `std::time::Duration`.
+  A repository binds and decodes `UnixNanos` directly, and a row struct keeps
+  its column's name. A crate that still carries an instant as an `i64`
+  converts at its call edge with `UnixNanos::new` or `.get()`.
 - Give each independently identified entity one stable ID as its sole primary
   key. Use a composite primary key only when the tuple is the domain identity.
 - For Workspace-owned data, every externally influenced read or write must
   match both the Workspace and entity identity, even when the entity ID is
-  globally unique. The one exception is Agent authentication at the
-  Organization MCP Endpoint: it finds the Registration by credential verifier
-  alone, because the credential is a secret, not an ID. The Workspace it
-  returns scopes every later read.
+  globally unique. Two exceptions find a row with no Workspace, and the
+  Workspace of the row found scopes every later read. Agent authentication at
+  the Organization MCP Endpoint finds the Registration by credential verifier
+  alone, because the credential is a secret, not an ID. A Run stream's `Open`
+  comes from a Run Executor the link admitted, and finds the Run by its id
+  and the execution claim a take gave that Run Executor.
 - Add every schema migration to `crates/coral-db/migrations`, the one shared
   chain. Write one portable file that both databases run. When SQLite and
   Postgres must perform a step differently, add one file with the same name to
@@ -185,19 +237,64 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
   earlier `main` must keep booting.
   `scripts/check-migrations.sh` checks this.
   Keep the fence that rejects state written by Coral 0.x.
+- A rolling upgrade runs two Coral releases on one database: the newer one
+  migrates at boot while the older one still serves. Two rules follow.
+  - The previous release keeps working on the schema that a new migration
+    leaves. Keep a migration additive: a new table, a new index, a new column
+    that is nullable or has a default. A new column changes no query that
+    names its columns, so name them: no `SELECT *`, and no `INSERT` without a
+    column list. To drop, rename, retype or tighten what a release uses,
+    stagger the change across releases. One release adds the new shape and
+    still writes the old one, because the release before it reads the old
+    one. A later release, which follows one that no longer uses the old
+    shape, migrates it away. Stored values follow the same rule: a release
+    reads a new value, such as a new `kind`, before any release writes it,
+    and no migration rewrites rows into a form the previous release cannot
+    read.
+  - A newer release never runs on an older schema. Coral applies its whole
+    plan before it serves, and code relies on that schema: do not probe for a
+    table or a column, and do not keep a path for a database that lacks a
+    migration.
+
+  `scripts/check-migrations.sh` names each statement in a new migration that
+  can break an older release, and says how to declare one that does not. It
+  reads SQL text in the shared files and the Postgres halves, not stored
+  values: keep the values rule yourself.
+
+  A deployment may run any build of `main`, and two builds between two
+  releases have one version. So a removal names a step, not a release: the
+  migration of the change that stopped using what it removes. Give that
+  change a migration. If it needs none, add a marker, a migration that holds
+  only a comment. Coral acts on the name (`crates/coral-db/src/upgrade.rs`).
+  On Postgres it applies the removal only where the named step is applied
+  already, so an upgrade cannot skip the build that stopped. On both
+  databases, no Coral whose plan lacks the named step starts afterwards. The
+  check accepts a named step only when a release has it, because a release
+  user upgrades from one release to the next. The removal also names the
+  first release that has the step. Coral decides nothing by it: a refusal
+  tells the operator to reach that release, one version at a time. The check
+  prints the release to write.
 - Keep schemas portable across SQLite and Postgres and fail on schema drift;
   do not use `IF NOT EXISTS` to hide unexpected state.
 - When a migration needs a database feature whose availability it cannot
   ensure or diagnose clearly, such as `pg_trgm` or FTS5's trigram tokenizer,
   check it at boot before the chain runs, as `coral_search::prepare_storage`
   does. The check names the feature and what the operator can do about it.
-- Universal Search's vector table is the one table outside the chain, so a
-  Postgres without pgvector still runs the chain. While
-  `[search] semantic_search_enabled` is on, boot needs pgvector, and
-  `coral_search::prepare_vector_table` creates the table at boot and
-  recreates it only when the manifest's dimension changes: an existing table
-  keeps any other change to its shape. `scripts/check-migrations.sh` rejects a
-  migration that names pgvector.
+- Universal Search's vector table (on SQLite, a key table and a sqlite-vec
+  table) is the one table outside the chain, so a Postgres without pgvector
+  still runs the chain. While
+  `[search] semantic_search_enabled` is on, boot needs pgvector on Postgres
+  and sqlite-vec on SQLite, and `coral_search::prepare_vector_table` creates
+  the table at boot and recreates it only when the manifest's dimension
+  changes. On a table of that dimension, boot adds the nullable columns and
+  the index of vector reuse when they are missing: the one place where
+  Coral probes for a column. It refuses a reuse column or index of another
+  shape, and keeps the rows and any other change to the key table. An older
+  Coral writes that table with the columns it knows and leaves the digest
+  stale, so the digest counts only while the stamp written with it equals
+  the vector's source stamp, as `field_names_fingerprint` does on
+  `search_entities`.
+  `scripts/check-migrations.sh` rejects a migration that names pgvector.
 - Run shared repository behavior tests against SQLite and Postgres. Use
   `make postgres-tests` for Rust repository tests. For Reel's Postgres product
   evidence, use the E2E scope and cadence under Validation.
@@ -211,11 +308,14 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
 - Wax (`apps/reef/app/wax`) owns reusable visual behavior and styling. Extend
   its primitives when a UI needs a missing capability; app-specific modules
   compose Wax and own layout, not a parallel set of controls or theme values.
+- `apps/reef/app/wax` stands alone, so that another app can use a copy of that
+  one folder. A Wax file imports a package or another Wax file. Put a helper or
+  an asset that Wax needs in that folder.
 - When a table row opens a page, pass the path to `Table.Row`'s `to` so a
   click anywhere in the row opens it, and link its name with `Table.RowLink`.
   Do not make only the name a link, or style the name as a link.
   Use `Table.useRowCursor` so ↑, ↓ and Enter reach the rows.
-- Match a filter field's text with `filterQuery` (`apps/reef/app/utils/filter-query.ts`),
+- Match a filter field's text with `filterQuery` (`apps/reef/app/wax/utils/filter-query.ts`),
   not `includes`, so every filter trims the query and ignores case the same
   way. To bold the matches, use Wax's `HighlightedMatches`.
 - Do not show status or meaning with color alone. Pair color with a distinct
@@ -226,6 +326,10 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
   to a same-origin resource route. Loaders supply initial data; streams only
   push later changes. Reef's `.oxlintrc.json` and
   `app/__tests__/architecture.test.ts` enforce the rest of this boundary.
+- The organization's settings have their own navigation, which replaces the
+  sidebar's workspace switcher and pages. A page joins them by sitting under
+  the `routes/settings.tsx` layout in `routes.ts`. Do not decide which
+  navigation to show from a page's path: the pages keep unrelated addresses.
 - Add or extend Reef Vitest coverage when a change fixes a reproducible bug,
   introduces branching behavior (validation, state transitions, or error handling),
   or affects security or an architecture invariant. Name the failure the test
@@ -279,31 +383,50 @@ has the reasons; `ee/AGENTS.md` has the rules for work inside `ee/`.
   bare error check also passes on a database failure.
 - Assert deltas and domain properties, not totals. Event counts, byte sizes, and
   page sizes move whenever unrelated behavior changes.
+- To prove that a read does not send a statement for each row, read
+  `TestDatabase::statements_sent` around it for a small fixture and a large
+  one, and assert that the two differences are equal. It counts reads and
+  writes on both databases.
 - Extend the nearest shared helper (`coral-test-support` or the crate's test
   harness) and write near-duplicate cases as one table test. After a TDD loop,
   fold the tracer tests into that table before you open the PR.
 - A test that compiles TypeScript but is not about the compilation deadline
   uses `coral_test_support::TEST_COMPILATION_TIMEOUT`. The production deadline
   fails such tests on a starved runner.
+- A test that runs a Program serves its `RunModule` on a Run Executor in the
+  test process: `coral_run::testing::serve_on_run_executor` (the
+  `test-support` feature of `coral-run`). The rule that the Coral process
+  starts no V8 isolate is for the shipped binary. A test about the `coral`
+  binary, its children or its process boundary goes under
+  `crates/coral/tests`, which builds the binary, and passes
+  `env!("CARGO_BIN_EXE_coral")` through `Launch.run_executor_program` or
+  `ServerBuilder::with_run_executor_program`.
+- A test server whose subject is not semantic search turns it off: write its
+  config with `coral_test_support::write_server_config`. With the default on,
+  a start whose state root holds no model, as a test's fresh one does,
+  downloads the model (133 MB) from GitHub and runs the Embedder.
+  Reel's stack and its Desktop profiles turn it off too.
 - In a unit or in-process test, drive time with fake timers or a test
-  clock, not real waits. An end-to-end journey whose subject is real elapsed
-  time, such as a session's renewal, keeps the real clocks. Read the clock
-  once per decision, in tests and product code alike: two readings can
-  differ, and a millisecond then decides which of two equal timers fires
-  first.
+  clock, not real waits. A test that starts Coral in its own process gives it
+  a `coral_test_support::ManualClock` through `Launch::clock`. A Reel journey
+  whose subject is real elapsed time, such as a session's renewal, keeps the
+  real clocks. Read the clock once per decision, in tests and product code
+  alike: two readings can differ, and a millisecond then decides which of two
+  equal timers fires first.
 - Inject faults through the owning crate's API or
   `TestDatabase::execute_fixture_sql`, so the test runs on both databases.
   Production `#[cfg(test)]` hooks only synchronize timing; every tested path is
   one production runs.
 - Before a test asserts that something did not happen, switch off every path
-  that could make it happen. Two owner paths record an Approval Request's
-  expiry: its timer, and the periodic precheck of parked waits
+  that could make it happen. Three paths record an Approval Request's
+  expiry: the loop's timer, the loop's periodic precheck of parked waits
   (`ExecutionPolicy::with_wakeups`), which wakes the parked Invocation so its
-  held recheck finds the deadline passed and records it.
+  held recheck finds the deadline passed and records it, and the Run
+  sweeper.
 - Do not race a real timer against database work: the database is slower on
   CI, most of all on Postgres. Give the Run a long real deadline and send the
-  timer's message to the owner yourself. Order messages by waiting on an
-  observer signal, such as `CommitProbe::delivered`, never on `sleep`.
+  timer's message to the loop yourself. Order messages by waiting on an
+  observer signal, such as `CommitGate::dequeued`, never on `sleep`.
 - A test hook that blocks a Tokio task blocks in `tokio::task::block_in_place`,
   and its tests use `#[tokio::test(flavor = "multi_thread")]`: it panics on
   the default current-thread runtime. A plain blocking call also strands the
@@ -327,6 +450,7 @@ required gates below after the change stabilizes, then report what ran:
 | Postgres-backed behavior | `make postgres-tests`                                                                                                                                                                        |
 | Reef                     | `npm run check --prefix apps/reef`, `npm run typecheck --prefix apps/reef`, `npm test --prefix apps/reef`, `npm run build --prefix apps/reef`, then `npm run test:server --prefix apps/reef` |
 | Desktop                  | `npm run check --prefix apps/desktop`, `npm test --prefix apps/desktop`, then the Reel `desktop` suite: `npm run test:e2e --prefix apps/reef -- --suite desktop`                             |
+| Helm chart               | `make chart-checks`, then `npm run test:e2e --prefix apps/reef -- --suite helm-install`                                                                                                      |
 | Runtime or Reef image    | `make docker-test`                                                                                                                                                                           |
 
 ### E2E scope and cadence

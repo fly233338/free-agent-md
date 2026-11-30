@@ -2,12 +2,6 @@
   "full_name": "triwinds/ns-emu-tools",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "9b41da09fc9a92401ad6fe5e5f691aa4a399deae",
-      "pushed_at": "2026-10-28T05:40:18Z",
-      "stars": 4978
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "3b7b1e571b5a554cc7bafdd46b23c2713b42f23c",
       "pushed_at": "2026-11-01T05:59:53Z",
@@ -177,6 +171,12 @@
     },
     {
       "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "b40f62c5e5a9568b478e616c050e1864b9076ce4",
+      "pushed_at": "2026-11-29T07:23:23Z",
+      "stars": 4987
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
       "commit_sha": "b40f62c5e5a9568b478e616c050e1864b9076ce4",
       "pushed_at": "2026-11-29T07:23:23Z",
       "stars": 4987

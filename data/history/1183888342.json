@@ -2,12 +2,6 @@
   "full_name": "stablyai/orca",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "fdfcfb355175c64d05c4e78170f884a8270d0dff",
-      "pushed_at": "2026-10-31T09:43:51Z",
-      "stars": 111361
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "4e2fcfe99cfb9eacaf65944ab7157ddef663c6a7",
       "pushed_at": "2026-11-01T10:32:21Z",
@@ -180,6 +174,12 @@
       "commit_sha": "24a04dd0ddbb753c67e3cbd5e40b8a71ac4665be",
       "pushed_at": "2026-11-29T12:01:01Z",
       "stars": 144409
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
+      "commit_sha": "a20942947e02cf48cb854c908e1903efa7d37dbe",
+      "pushed_at": "2026-11-30T13:51:05Z",
+      "stars": 146670
     }
   ],
   "repo_id": 1183888342

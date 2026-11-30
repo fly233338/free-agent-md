@@ -2,12 +2,6 @@
   "full_name": "cssnano/cssnano",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "9da80d64b2874931d887221c639a1592a8cbfd77",
-      "pushed_at": "2026-10-31T02:47:23Z",
-      "stars": 4981
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "9da80d64b2874931d887221c639a1592a8cbfd77",
       "pushed_at": "2026-11-01T02:18:41Z",
@@ -177,6 +171,12 @@
     },
     {
       "checked_at": "2026-11-29T12:04:04Z",
+      "commit_sha": "136bfd44501748d2edb99082a85ed38c4ff10239",
+      "pushed_at": "2026-11-26T13:38:49Z",
+      "stars": 4978
+    },
+    {
+      "checked_at": "2026-11-30T13:52:28Z",
       "commit_sha": "136bfd44501748d2edb99082a85ed38c4ff10239",
       "pushed_at": "2026-11-26T13:38:49Z",
       "stars": 4978

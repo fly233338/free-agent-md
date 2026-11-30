@@ -2,12 +2,6 @@
   "full_name": "microsoft/winget-pkgs",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "edba0cf8f3fbead428eee9d1328aa9b89324f084",
-      "pushed_at": "2026-10-31T09:33:32Z",
-      "stars": 11266
-    },
-    {
       "checked_at": "2026-11-01T10:34:00Z",
       "commit_sha": "cb57e5ccd2e642dc15f7cc8e287f44f43120f121",
       "pushed_at": "2026-11-01T10:30:19Z",

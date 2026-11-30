@@ -2,12 +2,6 @@
   "full_name": "pytorch/pytorch",
   "points": [
     {
-      "checked_at": "2026-10-31T09:44:15Z",
-      "commit_sha": "2812db30313d5785cecbdc918a0ef50d310a461c",
-      "pushed_at": "2026-10-31T09:43:17Z",
-      "stars": 105030
-    },
-    {
       "checked_at": "2026-11-04T11:01:57Z",
       "commit_sha": "765b7ef3fd6ac018b2cf3c35d8a66a3594636f50",
       "pushed_at": "2026-11-04T10:59:40Z",
