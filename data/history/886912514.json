@@ -2,12 +2,6 @@
   "full_name": "ag2ai/ag2",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "be11666a5d046e38bd3026f1e1a0b4887819261c",
-      "pushed_at": "2026-11-01T10:32:33Z",
-      "stars": 5037
-    },
-    {
       "checked_at": "2026-11-04T11:01:57Z",
       "commit_sha": "472627dccd15cc2c71ec2d4dd673bf809275a657",
       "pushed_at": "2026-11-04T10:58:20Z",

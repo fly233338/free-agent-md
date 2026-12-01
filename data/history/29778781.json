@@ -2,12 +2,6 @@
   "full_name": "slack-go/slack",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "4ad597752ae807527e8e88ee16e63e9e392b4a81",
-      "pushed_at": "2026-11-01T09:01:31Z",
-      "stars": 4972
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "b5d04c2fb5b227185bf731aa8855db4a56e43800",
       "pushed_at": "2026-11-02T09:38:13Z",
@@ -180,6 +174,12 @@
       "commit_sha": "fe9c907809350a2b5aca07341fdd3eff1e70e866",
       "pushed_at": "2026-11-29T16:44:35Z",
       "stars": 4975
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "6bf3274f8501b58a90e57ad4e49e27f746f21674",
+      "pushed_at": "2026-12-01T17:29:18Z",
+      "stars": 4977
     }
   ],
   "repo_id": 29778781

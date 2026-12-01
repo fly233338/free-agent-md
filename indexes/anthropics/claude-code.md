@@ -1,7 +1,7 @@
 # anthropics/claude-code instruction files
 
-Upstream: [anthropics/claude-code](https://github.com/anthropics/claude-code) · License: `NOASSERTION` · Commit: `4bac1f5489fbef3c7c769d55e16cce2ea06d9e3c`
+Upstream: [anthropics/claude-code](https://github.com/anthropics/claude-code) · License: `NOASSERTION` · Commit: `b21b755eeda9396389b73f343c44c0b1a01a8f13`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/anthropics/claude-code/CLAUDE.md) | [Source](https://github.com/anthropics/claude-code/blob/4bac1f5489fbef3c7c769d55e16cce2ea06d9e3c/CLAUDE.md) | `0fafa0a267c1a7320c4d9ccb4acaa27bdb7062e34cb23569f32a7a472ed0c7ac` | 2,218 B |
+| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/anthropics/claude-code/CLAUDE.md) | [Source](https://github.com/anthropics/claude-code/blob/b21b755eeda9396389b73f343c44c0b1a01a8f13/CLAUDE.md) | `0fafa0a267c1a7320c4d9ccb4acaa27bdb7062e34cb23569f32a7a472ed0c7ac` | 2,218 B |

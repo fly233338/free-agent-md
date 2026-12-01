@@ -2,12 +2,6 @@
   "full_name": "neovim/neovim",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "a82037d1d11ba35fb59e2a459f823e3bc81b67f4",
-      "pushed_at": "2026-11-01T10:21:48Z",
-      "stars": 103278
-    },
-    {
       "checked_at": "2026-11-09T11:42:06Z",
       "commit_sha": "4ae8f0bb82d097c4173f78239fcbd6c538575e84",
       "pushed_at": "2026-11-09T11:40:39Z",

@@ -2,12 +2,6 @@
   "full_name": "ollama/ollama",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "c1db5f9ef203b2e946161bf4c6bd4f2ec7f123b3",
-      "pushed_at": "2026-10-31T22:46:17Z",
-      "stars": 185527
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "c1db5f9ef203b2e946161bf4c6bd4f2ec7f123b3",
       "pushed_at": "2026-11-02T05:30:37Z",
@@ -180,6 +174,12 @@
       "commit_sha": "d0e848237e61ea0b4c2a66f825752103abb12b63",
       "pushed_at": "2026-11-29T18:03:39Z",
       "stars": 188596
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "ed4347b21f081d65ff680466408084c498d05216",
+      "pushed_at": "2026-12-01T21:08:05Z",
+      "stars": 188756
     }
   ],
   "repo_id": 658928958

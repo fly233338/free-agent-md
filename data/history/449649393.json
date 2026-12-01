@@ -2,12 +2,6 @@
   "full_name": "keploy/keploy",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "78c77879d691c96de9740939fcbf47294034cf3d",
-      "pushed_at": "2026-11-01T10:32:31Z",
-      "stars": 18956
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "63f937b280aeb73d5c96c28824cf0e7d44dbd2a6",
       "pushed_at": "2026-11-02T11:18:57Z",

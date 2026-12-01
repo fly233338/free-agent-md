@@ -2,12 +2,6 @@
   "full_name": "supabase/supabase",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "a05e7ec1d79e67cba65e3871b7caf105db27f8b1",
-      "pushed_at": "2026-11-01T06:15:21Z",
-      "stars": 114395
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "512b15e3ddd0143522c980263fb4ef7bb67a4631",
       "pushed_at": "2026-11-02T11:15:51Z",
@@ -180,6 +174,12 @@
       "commit_sha": "d86bc8fb9deae0b10a7440389bfb5d45a349f332",
       "pushed_at": "2026-11-30T13:48:32Z",
       "stars": 115653
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "b610d677c50a226a20d6239ee87b6b5c9a18ef12",
+      "pushed_at": "2026-12-01T21:17:54Z",
+      "stars": 115729
     }
   ],
   "repo_id": 214587193

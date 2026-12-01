@@ -2,12 +2,6 @@
   "full_name": "surveyjs/survey-library",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "6b98a70dbe5e2c515a642cf9efce148caccaa68d",
-      "pushed_at": "2026-10-31T16:49:53Z",
-      "stars": 4918
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "aed009a1d136966c684a9c371ec44b5b5c1859e2",
       "pushed_at": "2026-11-02T11:17:18Z",
@@ -179,6 +173,12 @@
       "checked_at": "2026-11-30T13:52:28Z",
       "commit_sha": "828a6242b31ac2d2c3115ddd36409798a8d126d2",
       "pushed_at": "2026-11-30T13:39:29Z",
+      "stars": 4944
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "a6a4bbd3bf0bc732515070ca0430cb7c781bd515",
+      "pushed_at": "2026-12-01T19:40:56Z",
       "stars": 4944
     }
   ],

@@ -2,12 +2,6 @@
   "full_name": "anonaddy/anonaddy",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "0315a78015ae8a0f0f5fbeccf1d53bae7b3d27cc",
-      "pushed_at": "2026-10-29T14:54:24Z",
-      "stars": 4930
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "0315a78015ae8a0f0f5fbeccf1d53bae7b3d27cc",
       "pushed_at": "2026-10-29T14:54:24Z",
@@ -156,6 +150,12 @@
       "commit_sha": "6a6fcc063ee674daac5f8842d5e756da4fec5fe6",
       "pushed_at": "2026-11-17T09:01:38Z",
       "stars": 4964
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "6a6fcc063ee674daac5f8842d5e756da4fec5fe6",
+      "pushed_at": "2026-11-17T09:01:38Z",
+      "stars": 4965
     }
   ],
   "repo_id": 193104152

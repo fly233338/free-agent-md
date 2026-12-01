@@ -2,12 +2,6 @@
   "full_name": "ultraworkers/claw-code",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "f4fff38de1d47a6aeafe5b6b279d3f15d7cdc712",
-      "pushed_at": "2026-10-28T19:59:24Z",
-      "stars": 194990
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "51cfca114cf506a5d7a53ab1bffa8e1bbd3c780d",
       "pushed_at": "2026-11-02T01:23:47Z",
@@ -180,6 +174,12 @@
       "commit_sha": "0492eb3aa54312eab5ca338b5e7a5d554f86a648",
       "pushed_at": "2026-11-29T03:13:11Z",
       "stars": 194691
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "0492eb3aa54312eab5ca338b5e7a5d554f86a648",
+      "pushed_at": "2026-11-29T03:13:11Z",
+      "stars": 194685
     }
   ],
   "repo_id": 1197021090

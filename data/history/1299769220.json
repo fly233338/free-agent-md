@@ -2,10 +2,10 @@
   "full_name": "openai/codex-security",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "25bba53b4eb4c4222e5435e6a62312ecb0c9da41",
-      "pushed_at": "2026-11-01T10:33:39Z",
-      "stars": 11271
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "dcd2cc7eeb0069cde0c33a7ccef9903652ab149a",
+      "pushed_at": "2026-12-01T21:09:21Z",
+      "stars": 14517
     }
   ],
   "repo_id": 1299769220

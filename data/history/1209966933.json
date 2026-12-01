@@ -2,12 +2,6 @@
   "full_name": "morluto/rea",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "293db94dd00e1ee084dd0fcc7a8a9e4b49f671a1",
-      "pushed_at": "2026-11-01T10:33:22Z",
-      "stars": 416768
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "93b8b82db70279e40f484114cff9dc1958dc14ee",
       "pushed_at": "2026-11-02T10:31:51Z",
@@ -180,6 +174,12 @@
       "commit_sha": "54a700e18c1973ab1965d38f36499504ec094730",
       "pushed_at": "2026-11-30T13:51:58Z",
       "stars": 484259
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "c3dbd0f1e4fab21334a955a8574beeb22799d30e",
+      "pushed_at": "2026-12-01T21:20:19Z",
+      "stars": 485990
     }
   ],
   "repo_id": 1209966933

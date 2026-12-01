@@ -2,12 +2,6 @@
   "full_name": "OrchestratorInc/agent-orchestrator",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "85f47aba961a25a21a7b9280d26f0608b0a944e9",
-      "pushed_at": "2026-11-01T10:30:30Z",
-      "stars": 13977
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "b0799fe5089cb82625bff24ca81ab3f954919a2d",
       "pushed_at": "2026-11-02T11:17:58Z",
@@ -54,6 +48,12 @@
       "commit_sha": "2c6316613a7b963d946c35a1ff4bdb87379cb51f",
       "pushed_at": "2026-11-28T11:49:51Z",
       "stars": 15231
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "783126a85eaad52c0a7ae11d9c831d0904bb535e",
+      "pushed_at": "2026-12-01T21:20:09Z",
+      "stars": 15364
     }
   ],
   "repo_id": 1156994049

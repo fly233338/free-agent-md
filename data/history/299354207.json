@@ -2,12 +2,6 @@
   "full_name": "rustdesk/rustdesk",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "23e5bb471a040d62f0a6ad52591fb30784265b73",
-      "pushed_at": "2026-11-01T05:50:27Z",
-      "stars": 127762
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "f9586e171427c1b078b4f3fe81a5729a5d21aa5c",
       "pushed_at": "2026-11-02T10:10:37Z",
@@ -180,6 +174,12 @@
       "commit_sha": "e78e6ab0eeff817f3d429bb238ca72c8975c8210",
       "pushed_at": "2026-11-30T10:40:56Z",
       "stars": 132198
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "621cace69651f9b4ad4651bc053ab484d2d96ed2",
+      "pushed_at": "2026-12-01T15:51:18Z",
+      "stars": 132511
     }
   ],
   "repo_id": 299354207

@@ -2,12 +2,6 @@
   "full_name": "torvalds/linux",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "cbbddb6b08cc9900a87cccaa9b22bbe06aa4f50a",
-      "pushed_at": "2026-10-31T22:11:18Z",
-      "stars": 254020
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "6628e7d4c6b25c8d18f1345e3a20d21829aae7e4",
       "pushed_at": "2026-11-01T22:34:12Z",
@@ -180,6 +174,12 @@
       "commit_sha": "fe6ff8d5d675c01793b9f051d16055dd4aa75244",
       "pushed_at": "2026-11-29T22:26:13Z",
       "stars": 257248
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "693c2e04e3f1d4c59af236e1211b7b8cb165a790",
+      "pushed_at": "2026-12-01T17:57:35Z",
+      "stars": 257449
     }
   ],
   "repo_id": 2325298

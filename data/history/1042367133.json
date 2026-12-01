@@ -2,12 +2,6 @@
   "full_name": "github/spec-kit",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "7370e592f3cd9c06e5b698983957e227c75b30e2",
-      "pushed_at": "2026-10-30T16:19:58Z",
-      "stars": 144636
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "7370e592f3cd9c06e5b698983957e227c75b30e2",
       "pushed_at": "2026-10-30T16:19:58Z",
@@ -180,6 +174,12 @@
       "commit_sha": "f2010547121b3351e4923fe467205079e4593a32",
       "pushed_at": "2026-11-26T21:54:22Z",
       "stars": 153059
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "397d9d1b248421f46ede83114eec76ce8ac905a6",
+      "pushed_at": "2026-12-01T20:07:47Z",
+      "stars": 153330
     }
   ],
   "repo_id": 1042367133

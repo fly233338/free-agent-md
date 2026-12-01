@@ -111,9 +111,10 @@ section binds (`rules/RULES.md`, "Agents").
   tip over all commits since its last run. It runs the full build, default-member
   tests, workspace check and clippy, format, caps, boot and wasm check; `affected.mjs`
   selects the other Cargo and Bun suites, app drives, macOS and UIKit XCTests,
-  conformance and Apple platform builds. The quick difftest runs each hour; the
-  longer semantics checks reuse passing input fingerprints. Every suite runs at
-  least daily. New failures are bisected independently through affected commits with the
+  conformance, Apple platform builds and the scroll render bench's check. The
+  quick difftest runs each hour; the longer semantics checks reuse passing input
+  fingerprints. Every suite runs at least daily.
+  New failures are bisected independently through affected commits with the
   failing suites and their prerequisite builds; the actual parent must pass. A probe
   that cannot finish names its range without assigning blame. Logs and attribution are in the lane's
   `target/async/`, local issues and git notes (`refs/notes/async`, `async2`).

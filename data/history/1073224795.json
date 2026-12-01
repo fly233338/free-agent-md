@@ -2,12 +2,6 @@
   "full_name": "obra/superpowers",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
-      "pushed_at": "2026-10-29T23:35:34Z",
-      "stars": 310301
-    },
-    {
       "checked_at": "2026-11-02T11:18:59Z",
       "commit_sha": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
       "pushed_at": "2026-10-29T23:35:34Z",
@@ -180,6 +174,12 @@
       "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
       "pushed_at": "2026-11-28T05:13:56Z",
       "stars": 330396
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "pushed_at": "2026-11-28T05:13:56Z",
+      "stars": 330485
     }
   ],
   "repo_id": 1073224795

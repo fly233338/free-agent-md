@@ -2,12 +2,6 @@
   "full_name": "yetone/magpie",
   "points": [
     {
-      "checked_at": "2026-11-01T10:34:00Z",
-      "commit_sha": "d1a94f5792136c2a666ddf13cd5210168c69635e",
-      "pushed_at": "2026-11-01T10:33:57Z",
-      "stars": 27295
-    },
-    {
       "checked_at": "2026-11-06T11:00:19Z",
       "commit_sha": "fcc0daa23e990dd02d7da66167283e6242af3b66",
       "pushed_at": "2026-11-06T10:53:38Z",
@@ -102,6 +96,12 @@
       "commit_sha": "c4d3443143d91943f28734d2607ec1fc9961e201",
       "pushed_at": "2026-11-30T13:46:31Z",
       "stars": 43576
+    },
+    {
+      "checked_at": "2026-12-01T21:20:20Z",
+      "commit_sha": "e1204d4f125a3fc3fdc095a7f5a7d5824ca301e6",
+      "pushed_at": "2026-12-01T21:08:02Z",
+      "stars": 44325
     }
   ],
   "repo_id": 1383809012
