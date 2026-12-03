@@ -2,12 +2,6 @@
   "full_name": "infiniflow/ragflow",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "f1a2fa5dacbbb97eb8379348bd05f0b00909ec36",
-      "pushed_at": "2026-11-02T11:17:20Z",
-      "stars": 93348
-    },
-    {
       "checked_at": "2026-11-09T11:42:06Z",
       "commit_sha": "775b0280f3247833a849f8e97fd7497e46a535a8",
       "pushed_at": "2026-11-09T11:37:39Z",
@@ -30,6 +24,12 @@
       "commit_sha": "da4a1556a33b345d0233c2fd4888424cebf9ccfd",
       "pushed_at": "2026-11-23T12:50:06Z",
       "stars": 94589
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "1b350c4c5b28a29a0eaaf44fe528a96d56f40c74",
+      "pushed_at": "2026-12-03T02:21:47Z",
+      "stars": 95072
     }
   ],
   "repo_id": 730534580

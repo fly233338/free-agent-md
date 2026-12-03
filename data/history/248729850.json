@@ -2,12 +2,6 @@
   "full_name": "dotnetcore/BootstrapBlazor",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "d57d233f98b3972d877cfbbab0cbf39b6a7a4db6",
-      "pushed_at": "2026-11-02T09:54:14Z",
-      "stars": 4944
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "2f0d03499e02a0406c91167c53ce12b356ea6e3d",
       "pushed_at": "2026-11-03T05:04:17Z",
@@ -180,6 +174,12 @@
       "commit_sha": "ba3285fda472bbf439c6949034b4a869cb7972b7",
       "pushed_at": "2026-12-01T09:04:09Z",
       "stars": 4982
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "adcc3f69d27780eafcb307c38475d985a1e61951",
+      "pushed_at": "2026-12-03T02:24:13Z",
+      "stars": 4984
     }
   ],
   "repo_id": 248729850

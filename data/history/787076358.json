@@ -2,12 +2,6 @@
   "full_name": "firecrawl/firecrawl",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "6b02a6cdb9d9bea947f3674009e10c1aa2ff91ac",
-      "pushed_at": "2026-11-02T11:10:16Z",
-      "stars": 197814
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "5ca5e53bde538864e0ddcf359992583f381ea119",
       "pushed_at": "2026-11-03T05:32:41Z",
@@ -180,6 +174,12 @@
       "commit_sha": "772a51cc5915dcb2faeeaa54169cd56abdeecb9a",
       "pushed_at": "2026-12-01T21:19:08Z",
       "stars": 214417
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "6e271214211ef7a9f248f64326ee169475955d79",
+      "pushed_at": "2026-12-02T15:41:06Z",
+      "stars": 215499
     }
   ],
   "repo_id": 787076358

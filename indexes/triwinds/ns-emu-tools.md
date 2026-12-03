@@ -1,8 +1,8 @@
 # triwinds/ns-emu-tools instruction files
 
-Upstream: [triwinds/ns-emu-tools](https://github.com/triwinds/ns-emu-tools) · License: `AGPL-3.0` · Commit: `b40f62c5e5a9568b478e616c050e1864b9076ce4`
+Upstream: [triwinds/ns-emu-tools](https://github.com/triwinds/ns-emu-tools) · License: `AGPL-3.0` · Commit: `f9aa75f36eaf5c57898490c9793504b554137886`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/triwinds/ns-emu-tools/AGENTS.md) | [Source](https://github.com/triwinds/ns-emu-tools/blob/b40f62c5e5a9568b478e616c050e1864b9076ce4/AGENTS.md) | `3335d18dcfd92755406b4215f96245f6d15cdce03f4ca1802d69862762241472` | 815 B |
-| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/triwinds/ns-emu-tools/CLAUDE.md) | [Source](https://github.com/triwinds/ns-emu-tools/blob/b40f62c5e5a9568b478e616c050e1864b9076ce4/CLAUDE.md) | `f168c2e41ba979a0df20687277416dd9fa68cbddf8e88383a1188c7c84eb83be` | 480 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/triwinds/ns-emu-tools/AGENTS.md) | [Source](https://github.com/triwinds/ns-emu-tools/blob/f9aa75f36eaf5c57898490c9793504b554137886/AGENTS.md) | `3335d18dcfd92755406b4215f96245f6d15cdce03f4ca1802d69862762241472` | 815 B |
+| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/triwinds/ns-emu-tools/CLAUDE.md) | [Source](https://github.com/triwinds/ns-emu-tools/blob/f9aa75f36eaf5c57898490c9793504b554137886/CLAUDE.md) | `f168c2e41ba979a0df20687277416dd9fa68cbddf8e88383a1188c7c84eb83be` | 480 B |

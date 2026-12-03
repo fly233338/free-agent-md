@@ -2,12 +2,6 @@
   "full_name": "openobserve/openobserve",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "d84759f64f157caea65100790346501eac30cc8c",
-      "pushed_at": "2026-11-02T11:18:23Z",
-      "stars": 22673
-    },
-    {
       "checked_at": "2026-11-05T11:03:12Z",
       "commit_sha": "2de9f239ac74287e90e372035b1566d269977e89",
       "pushed_at": "2026-11-05T11:02:46Z",
@@ -30,6 +24,12 @@
       "commit_sha": "39408afdaee52dc432ba4dd157be22fc7d3a49ec",
       "pushed_at": "2026-11-18T11:47:03Z",
       "stars": 23102
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "a9602ab5b36350887ea811d1f3c8a70411de0f91",
+      "pushed_at": "2026-12-03T02:29:10Z",
+      "stars": 23261
     }
   ],
   "repo_id": 596377730

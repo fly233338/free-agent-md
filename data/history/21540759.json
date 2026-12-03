@@ -2,12 +2,6 @@
   "full_name": "avelino/awesome-go",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "2d96e5a9df8fcb1d0ceed64ffda28f9ac0fe6b93",
-      "pushed_at": "2026-11-02T08:22:59Z",
-      "stars": 191636
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "5e201a5e2340964477bbf5dc1babf83577606f92",
       "pushed_at": "2026-11-03T10:03:02Z",
@@ -180,6 +174,12 @@
       "commit_sha": "1814c619076d4cfd3991bcff3c7e3953d9ffe72f",
       "pushed_at": "2026-12-01T11:23:16Z",
       "stars": 197068
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "b57ba9becef843fe16ee014643c84e5871e1664f",
+      "pushed_at": "2026-12-02T11:17:21Z",
+      "stars": 197275
     }
   ],
   "repo_id": 21540759

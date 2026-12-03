@@ -1,8 +1,8 @@
 # langflow-ai/langflow instruction files
 
-Upstream: [langflow-ai/langflow](https://github.com/langflow-ai/langflow) · License: `MIT` · Commit: `2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea`
+Upstream: [langflow-ai/langflow](https://github.com/langflow-ai/langflow) · License: `MIT` · Commit: `177862efbb9164d6554d4f7dd42883eb82e63d2d`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/langflow-ai/langflow/AGENTS.md) | [Source](https://github.com/langflow-ai/langflow/blob/2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea/AGENTS.md) | `6175d997bf5cfe3658d38a3f8f720ad4ac2f2b5a37b9b220c6ae5616c49d5fa0` | 11,859 B |
-| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/langflow-ai/langflow/CLAUDE.md) | [Source](https://github.com/langflow-ai/langflow/blob/2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea/CLAUDE.md) | `c2c1b706b236e9058a910b1c372c673dbaad9e2c91015883a71f984fca5b2e5c` | 427 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/langflow-ai/langflow/AGENTS.md) | [Source](https://github.com/langflow-ai/langflow/blob/177862efbb9164d6554d4f7dd42883eb82e63d2d/AGENTS.md) | `6175d997bf5cfe3658d38a3f8f720ad4ac2f2b5a37b9b220c6ae5616c49d5fa0` | 11,859 B |
+| `CLAUDE.md` | `CLAUDE.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/langflow-ai/langflow/CLAUDE.md) | [Source](https://github.com/langflow-ai/langflow/blob/177862efbb9164d6554d4f7dd42883eb82e63d2d/CLAUDE.md) | `c2c1b706b236e9058a910b1c372c673dbaad9e2c91015883a71f984fca5b2e5c` | 427 B |

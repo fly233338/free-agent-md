@@ -1,7 +1,7 @@
 # kubernetes/kubernetes instruction files
 
-Upstream: [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) · License: `Apache-2.0` · Commit: `4738781fff52b9985c3bbf68e3a745a6e974a414`
+Upstream: [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) · License: `Apache-2.0` · Commit: `95543ece9b16e17d866212c9079d7757fee5220e`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/kubernetes/kubernetes/AGENTS.md) | [Source](https://github.com/kubernetes/kubernetes/blob/4738781fff52b9985c3bbf68e3a745a6e974a414/AGENTS.md) | `622bc8e8b244a22cdeeddc0a1c4f11cf86631eb9a5a3bdadea575f4af0bc47f7` | 1,885 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/kubernetes/kubernetes/AGENTS.md) | [Source](https://github.com/kubernetes/kubernetes/blob/95543ece9b16e17d866212c9079d7757fee5220e/AGENTS.md) | `622bc8e8b244a22cdeeddc0a1c4f11cf86631eb9a5a3bdadea575f4af0bc47f7` | 1,885 B |

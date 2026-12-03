@@ -2,12 +2,6 @@
   "full_name": "Significant-Gravitas/AutoGPT",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "ef7f41cea9dba465d6cdcc2c81ae8b6e3d5b77d8",
-      "pushed_at": "2026-11-02T11:12:43Z",
-      "stars": 187868
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "ef7f41cea9dba465d6cdcc2c81ae8b6e3d5b77d8",
       "pushed_at": "2026-11-03T10:53:33Z",
@@ -180,6 +174,12 @@
       "commit_sha": "0a0e0111fa9bca0bce3f932dfdde7c77338c96be",
       "pushed_at": "2026-12-01T21:12:13Z",
       "stars": 188248
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "835eab3dfedacd392c73bd48cbdee6ef4187d926",
+      "pushed_at": "2026-12-03T02:29:34Z",
+      "stars": 188253
     }
   ],
   "repo_id": 614765452

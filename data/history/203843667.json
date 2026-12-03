@@ -2,12 +2,6 @@
   "full_name": "microsoft/FluidFramework",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "5e94cbfa27965a98428f7d26b69dd5b0a8abeb0d",
-      "pushed_at": "2026-11-02T05:11:31Z",
-      "stars": 4951
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "2f759dbc6f3edfd8a186d6b41c41e14e244f0459",
       "pushed_at": "2026-11-03T01:27:53Z",

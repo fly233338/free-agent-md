@@ -2,12 +2,6 @@
   "full_name": "meta/astryx",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "12610cb7fdd11452f6fc408dfebf298b04cc5508",
-      "pushed_at": "2026-11-02T11:18:15Z",
-      "stars": 13826
-    },
-    {
       "checked_at": "2026-11-04T11:01:57Z",
       "commit_sha": "62b3e17de23226e9fc6422fdd4c0540445a0d932",
       "pushed_at": "2026-11-04T10:58:28Z",
@@ -144,6 +138,12 @@
       "commit_sha": "78f3c254f87a5927a04674d8a36ed1c2ca3f097f",
       "pushed_at": "2026-12-01T21:18:51Z",
       "stars": 34296
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "6d356d1169cb8adc6d1cef801e4fcbb68664fa7d",
+      "pushed_at": "2026-12-03T02:27:46Z",
+      "stars": 34500
     }
   ],
   "repo_id": 1131202426

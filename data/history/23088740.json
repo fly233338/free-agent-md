@@ -2,12 +2,6 @@
   "full_name": "axios/axios",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "4417c7e2e485375905f028ed642b8cad86a39d38",
-      "pushed_at": "2026-11-02T11:15:38Z",
-      "stars": 109311
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "31cc02af55568ccdcb0e6f9b3a07850b64f4cf93",
       "pushed_at": "2026-11-03T10:57:39Z",

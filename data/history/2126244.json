@@ -2,12 +2,6 @@
   "full_name": "twbs/bootstrap",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "e93ba5e5267ac2f74d5d35f1c11bb476957de94b",
-      "pushed_at": "2026-11-02T08:12:35Z",
-      "stars": 174968
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "2871f2a55ccf18af64045b8fc37529391b285900",
       "pushed_at": "2026-11-03T10:08:36Z",
@@ -180,6 +174,12 @@
       "commit_sha": "c9a2cbf109604d0c4e9b293b487d1d255b50ffa6",
       "pushed_at": "2026-12-01T14:10:06Z",
       "stars": 175126
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "c9a2cbf109604d0c4e9b293b487d1d255b50ffa6",
+      "pushed_at": "2026-12-01T14:10:06Z",
+      "stars": 175128
     }
   ],
   "repo_id": 2126244

@@ -2,12 +2,6 @@
   "full_name": "electron/electron",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "9c80dad42fb42a445c92e83419b458bb3a785f6c",
-      "pushed_at": "2026-11-02T07:36:19Z",
-      "stars": 123708
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "9c80dad42fb42a445c92e83419b458bb3a785f6c",
       "pushed_at": "2026-11-03T10:39:39Z",
@@ -180,6 +174,12 @@
       "commit_sha": "0062b93a70248c0ba7c8dda48b6c2e2e767dc758",
       "pushed_at": "2026-12-01T21:18:54Z",
       "stars": 124240
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "bca345b7e12e686966b5a249124938aa8c87631a",
+      "pushed_at": "2026-12-03T01:20:12Z",
+      "stars": 124275
     }
   ],
   "repo_id": 9384267

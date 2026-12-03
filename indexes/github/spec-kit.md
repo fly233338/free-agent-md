@@ -1,7 +1,7 @@
 # github/spec-kit instruction files
 
-Upstream: [github/spec-kit](https://github.com/github/spec-kit) · License: `MIT` · Commit: `397d9d1b248421f46ede83114eec76ce8ac905a6`
+Upstream: [github/spec-kit](https://github.com/github/spec-kit) · License: `MIT` · Commit: `451edb8cbf4cb12cb2971b4de9a0c316ff1d22c9`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/github/spec-kit/AGENTS.md) | [Source](https://github.com/github/spec-kit/blob/397d9d1b248421f46ede83114eec76ce8ac905a6/AGENTS.md) | `190597d5c47628e78c01565a528636b17f4643053a1a7e4cf61369f1add79151` | 3,747 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/github/spec-kit/AGENTS.md) | [Source](https://github.com/github/spec-kit/blob/451edb8cbf4cb12cb2971b4de9a0c316ff1d22c9/AGENTS.md) | `190597d5c47628e78c01565a528636b17f4643053a1a7e4cf61369f1add79151` | 3,747 B |

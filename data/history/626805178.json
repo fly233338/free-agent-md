@@ -2,12 +2,6 @@
   "full_name": "langgenius/dify",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "24da932967e9dfac79c65db8c85632b4aaea5204",
-      "pushed_at": "2026-11-02T11:13:39Z",
-      "stars": 160223
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "b7c7b295170858955bfe3c74594a0fab3c74e27e",
       "pushed_at": "2026-11-03T10:54:32Z",
@@ -180,6 +174,12 @@
       "commit_sha": "e754753ea0487c3963f44814239024602f078376",
       "pushed_at": "2026-12-01T21:06:57Z",
       "stars": 162239
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "0ab374a44fe7626976741a39449ba0344acc058a",
+      "pushed_at": "2026-12-03T02:29:51Z",
+      "stars": 162317
     }
   ],
   "repo_id": 626805178

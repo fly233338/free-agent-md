@@ -8,6 +8,13 @@ To run and test, see [`README.md`](./README.md).
 
 Two habits that keep task-focused changes from scarring the rest of the repo:
 
+- **Know which deployments your change reaches.** QM has no single production: package,
+  platform-hosted, source-built and multi-tenant deployments all take their code from
+  `main`, each with different integrations switched on (see
+  [Deployment shapes](./docs/SPEC.md#deployment-shapes)). Before relying on Slack, app
+  connections (Composio), a model gateway, S3, one sandbox or deploy provider, or one
+  organization per database, check [Core and optional](./docs/SPEC.md#core-and-optional):
+  each is optional or differs between deployments, and the code must work without it.
 - **Do not add AI authorship attribution to commits or pull requests.** Omit
   `Co-authored-by` trailers for Codex, Claude, or other AI tools, and omit
   tool-generated attribution footers such as `Generated with Codex`. Preserve
@@ -122,7 +129,8 @@ Two habits that keep task-focused changes from scarring the rest of the repo:
   diff alone is not enough. If configuration or schema is unchanged, say so explicitly.
   Schema changes are new files in `db/migrations/` plus a regenerated `db/schema.sql`; see `db/README.md`.
 - **Verify locally with the affected tests, not the whole suite.** Run the tests covering
-  what you changed plus typecheck and lint, then push and let CI be the full gate — CI
+  what you changed plus typecheck and `npm run lint:ci` (exactly CI's Lint job, cached),
+  then push and let CI be the full gate — CI
   shards the suite across parallel runners, and reproducing that serially costs several
   times the wall clock for the same signal. Judge "affected" by callers rather than by diff
   size — a one-line edit to a helper with fifty importers reaches all fifty; run everything

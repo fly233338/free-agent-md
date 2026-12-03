@@ -2,12 +2,6 @@
   "full_name": "WordPress/gutenberg",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "7240cfe8e3bb5146ec9e4c13b061ab08689cc08c",
-      "pushed_at": "2026-11-02T11:18:47Z",
-      "stars": 11781
-    },
-    {
       "checked_at": "2026-11-30T13:52:28Z",
       "commit_sha": "550d7c654ced917fc38913c19e88cc0ae5890a97",
       "pushed_at": "2026-11-30T13:48:38Z",

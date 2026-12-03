@@ -2,12 +2,6 @@
   "full_name": "home-assistant/core",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "43efcde292eb8c5d9e0b5ec9ded9113abd1336eb",
-      "pushed_at": "2026-11-02T11:18:48Z",
-      "stars": 91911
-    },
-    {
       "checked_at": "2026-11-08T10:29:23Z",
       "commit_sha": "5f43388a3e2f732d7d131a2dd1c06a04a17a9051",
       "pushed_at": "2026-11-08T10:27:46Z",

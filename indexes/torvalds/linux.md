@@ -1,7 +1,7 @@
 # torvalds/linux instruction files
 
-Upstream: [torvalds/linux](https://github.com/torvalds/linux) · License: `NOASSERTION` · Commit: `693c2e04e3f1d4c59af236e1211b7b8cb165a790`
+Upstream: [torvalds/linux](https://github.com/torvalds/linux) · License: `NOASSERTION` · Commit: `d06ce6f1eb5eeffd4ebcfde345dc34a98131d106`
 
 | Type | Path | Snapshot | Fixed source | SHA-256 | Size |
 |---|---|---|---|---|---:|
-| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/torvalds/linux/AGENTS.md) | [Source](https://github.com/torvalds/linux/blob/693c2e04e3f1d4c59af236e1211b7b8cb165a790/AGENTS.md) | `d9e6892ff2c83807c34f4aeb06bff724068803d0e03470bfb81a8f5cbde5f090` | 6,034 B |
+| `AGENTS.md` | `AGENTS.md` | [Raw](https://raw.githubusercontent.com/fly233338/free-agent-md/main/snapshots/torvalds/linux/AGENTS.md) | [Source](https://github.com/torvalds/linux/blob/d06ce6f1eb5eeffd4ebcfde345dc34a98131d106/AGENTS.md) | `d9e6892ff2c83807c34f4aeb06bff724068803d0e03470bfb81a8f5cbde5f090` | 6,034 B |

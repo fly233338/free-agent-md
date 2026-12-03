@@ -2,12 +2,6 @@
   "full_name": "rlaope/oh-my-hermes",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "7269a5ea8ffc98cb4796ad3bbf1446cc0eb662d4",
-      "pushed_at": "2026-11-02T11:15:43Z",
-      "stars": 5035
-    },
-    {
       "checked_at": "2026-11-06T11:00:19Z",
       "commit_sha": "68768989d56706f444574a70af1e5484c673b11c",
       "pushed_at": "2026-11-06T10:55:40Z",
@@ -24,6 +18,12 @@
       "commit_sha": "571e60ed1650e56201dbbdaccaed0aba7a3424be",
       "pushed_at": "2026-11-29T11:46:03Z",
       "stars": 6185
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "14c9d7de9663fd6eed62268d882eae25954dbbd9",
+      "pushed_at": "2026-12-03T02:18:27Z",
+      "stars": 6258
     }
   ],
   "repo_id": 1258301311

@@ -2,12 +2,6 @@
   "full_name": "PostHog/posthog",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "1df14a1b82c7a24e0a4a0d19b7c708c9e76ee9a5",
-      "pushed_at": "2026-11-02T11:19:02Z",
-      "stars": 40593
-    },
-    {
       "checked_at": "2026-11-05T11:03:12Z",
       "commit_sha": "5ba895cc19c762ee5c49b75be98a8903b827704a",
       "pushed_at": "2026-11-05T11:03:05Z",
@@ -96,6 +90,12 @@
       "commit_sha": "a69ab88cdd1a854fa57802e27c1ed97500664f15",
       "pushed_at": "2026-11-29T12:03:57Z",
       "stars": 41232
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "25f5241a3f63757ee15ff88f9bb715d230c1fcb4",
+      "pushed_at": "2026-12-03T02:29:28Z",
+      "stars": 41324
     }
   ],
   "repo_id": 235901813

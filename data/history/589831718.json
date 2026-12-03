@@ -2,12 +2,6 @@
   "full_name": "Comfy-Org/ComfyUI",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "bb878b9ee35274e67931634ba9e8c338f8c06035",
-      "pushed_at": "2026-11-02T06:18:14Z",
-      "stars": 144580
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "ab08f7b2caa6d4007ecde3762116c6193613f43b",
       "pushed_at": "2026-11-03T10:18:52Z",
@@ -180,6 +174,12 @@
       "commit_sha": "1271d3652df7a0f8a3f574587e11ddebb7d9c2b9",
       "pushed_at": "2026-12-01T20:13:55Z",
       "stars": 149506
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "82994d9cb928d3d88cbf1c0e02d87a715aca6398",
+      "pushed_at": "2026-12-03T02:29:51Z",
+      "stars": 149675
     }
   ],
   "repo_id": 589831718

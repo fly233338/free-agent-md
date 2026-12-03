@@ -2,12 +2,6 @@
   "full_name": "surveyjs/survey-library",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "aed009a1d136966c684a9c371ec44b5b5c1859e2",
-      "pushed_at": "2026-11-02T11:17:18Z",
-      "stars": 4918
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "7bda6efb33ff82c756de9f87e8f64ef0e3d70655",
       "pushed_at": "2026-11-03T10:56:59Z",
@@ -180,6 +174,12 @@
       "commit_sha": "a6a4bbd3bf0bc732515070ca0430cb7c781bd515",
       "pushed_at": "2026-12-01T19:40:56Z",
       "stars": 4944
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "9cecce62bd85eb5ec57b4c697b7cc9c80714a3e3",
+      "pushed_at": "2026-12-02T19:07:51Z",
+      "stars": 4946
     }
   ],
   "repo_id": 40705341

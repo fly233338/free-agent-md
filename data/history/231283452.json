@@ -2,12 +2,6 @@
   "full_name": "excalidraw/excalidraw",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "8bcdca4526867433f99fdfcb55a063668db0c9dc",
-      "pushed_at": "2026-11-01T20:55:25Z",
-      "stars": 135016
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "dd2f8fc32b92cbf56f4abee6a0cf3b14681b4b55",
       "pushed_at": "2026-11-03T10:37:48Z",
@@ -180,6 +174,12 @@
       "commit_sha": "30a4c631a5e4ffc1c1f9dab6a54b6dca495bc676",
       "pushed_at": "2026-12-01T21:17:50Z",
       "stars": 136699
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "548eff0c3dedbee7a1839f66940098e65d9446a2",
+      "pushed_at": "2026-12-02T19:22:53Z",
+      "stars": 136778
     }
   ],
   "repo_id": 231283452

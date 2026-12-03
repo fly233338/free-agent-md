@@ -2,12 +2,6 @@
   "full_name": "flipt-io/flipt",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "4cacb7ca5032952429cb980d08aeaeffa22d97f3",
-      "pushed_at": "2026-10-29T21:40:06Z",
-      "stars": 4934
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "4cacb7ca5032952429cb980d08aeaeffa22d97f3",
       "pushed_at": "2026-10-29T21:40:06Z",
@@ -180,6 +174,12 @@
       "commit_sha": "e096b910a1d0feddd59b946ab49aec65ff64e500",
       "pushed_at": "2026-12-01T17:28:18Z",
       "stars": 4955
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "18e68393d1da8917471728e4a785e1c7c548c738",
+      "pushed_at": "2026-12-02T19:10:22Z",
+      "stars": 4957
     }
   ],
   "repo_id": 72894587

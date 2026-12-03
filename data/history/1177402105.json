@@ -2,12 +2,6 @@
   "full_name": "heygen-com/hyperframes",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "c54f84859d8ce2b1d13e351e4c9f8b1cdfcb06cc",
-      "pushed_at": "2026-11-02T11:15:52Z",
-      "stars": 77404
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "7ae108005a148809ccd9c039616f452838a8f918",
       "pushed_at": "2026-11-03T10:54:02Z",
@@ -138,6 +132,12 @@
       "commit_sha": "afdc85d3a71e3b830ed5c36e92a751ca7d552920",
       "pushed_at": "2026-12-01T21:18:56Z",
       "stars": 94056
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "eafdff53b0373a23b24af5c79ea53170d60a6114",
+      "pushed_at": "2026-12-03T02:27:18Z",
+      "stars": 94825
     }
   ],
   "repo_id": 1177402105

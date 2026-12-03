@@ -2,12 +2,6 @@
   "full_name": "vercel/next.js",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "9013923f058167af8c2ab2241a13421de7757b14",
-      "pushed_at": "2026-11-02T11:15:05Z",
-      "stars": 143463
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "e8ec2aed9266e4550789c78749d4de6297e66d5d",
       "pushed_at": "2026-11-03T10:53:53Z",
@@ -180,6 +174,12 @@
       "commit_sha": "45f6dae1844cb5973cd06469bbdf91c60cebcc14",
       "pushed_at": "2026-12-01T21:19:11Z",
       "stars": 143902
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "822a20a8b16a1f36d78f89c6039a8732c063390a",
+      "pushed_at": "2026-12-03T02:28:03Z",
+      "stars": 143928
     }
   ],
   "repo_id": 70107786

@@ -2,12 +2,6 @@
   "full_name": "react/react",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "76baa3b5434fad315ece9cfd4d20d7a8d6c34a25",
-      "pushed_at": "2026-10-31T13:53:11Z",
-      "stars": 252083
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "76baa3b5434fad315ece9cfd4d20d7a8d6c34a25",
       "pushed_at": "2026-10-31T13:53:11Z",
@@ -180,6 +174,12 @@
       "commit_sha": "f732f2ad70f3334c7631b4cf7da413b0471521ea",
       "pushed_at": "2026-12-01T19:20:21Z",
       "stars": 253018
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "d27a4db0e22abd379013cf89a465d7d89678b8cb",
+      "pushed_at": "2026-12-02T21:45:21Z",
+      "stars": 252686
     }
   ],
   "repo_id": 10270250

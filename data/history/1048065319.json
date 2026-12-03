@@ -2,12 +2,6 @@
   "full_name": "thedotmack/claude-mem",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "26ccf4d8a029d97fb5fb88a9f1ddd73729ad1b1a",
-      "pushed_at": "2026-11-02T10:09:11Z",
-      "stars": 110162
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "02584c4ac9d92fea45adf5c61e22c546b5738621",
       "pushed_at": "2026-11-03T03:52:52Z",
@@ -180,6 +174,12 @@
       "commit_sha": "1829af803f7ff782bc3d3d54adbcf5edd44098d1",
       "pushed_at": "2026-12-01T21:18:52Z",
       "stars": 121167
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "09f100c2b428451f40825ee34d482ed892d01634",
+      "pushed_at": "2026-12-02T18:02:11Z",
+      "stars": 121417
     }
   ],
   "repo_id": 1048065319

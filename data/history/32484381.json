@@ -2,12 +2,6 @@
   "full_name": "ripienaar/free-for-dev",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "0dab5a726dd83f26aa23fff5fa4c95d1aebdf711",
-      "pushed_at": "2026-11-01T19:27:55Z",
-      "stars": 141512
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "04cc6197aa119f9e6f495557c24655f9bd8506cf",
       "pushed_at": "2026-11-03T10:33:47Z",
@@ -180,6 +174,12 @@
       "commit_sha": "0947506ebea935be404d0941140fb7ac80b3a3b2",
       "pushed_at": "2026-12-01T19:10:05Z",
       "stars": 144599
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "bf564b0d42da1a829bd8fee100b015de6ef99c9b",
+      "pushed_at": "2026-12-02T05:55:58Z",
+      "stars": 144687
     }
   ],
   "repo_id": 32484381

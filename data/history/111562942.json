@@ -2,12 +2,6 @@
   "full_name": "statamic/cms",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "feaa91e64b6717a37728935b031377063ac0b28c",
-      "pushed_at": "2026-11-02T11:17:14Z",
-      "stars": 4913
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "e4fc69521d066ad03eaa905fad349b905cb21f49",
       "pushed_at": "2026-11-03T10:03:45Z",
@@ -180,6 +174,12 @@
       "commit_sha": "22f8a86bbae08cfcc2c6068a426fdf3ebaa30b46",
       "pushed_at": "2026-12-01T17:40:14Z",
       "stars": 4923
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "bd1b89edd41969a8b8c693704406ef7ae8b26745",
+      "pushed_at": "2026-12-02T21:52:11Z",
+      "stars": 4924
     }
   ],
   "repo_id": 111562942

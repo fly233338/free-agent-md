@@ -2,12 +2,6 @@
   "full_name": "woocommerce/woocommerce",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "53e313c06b91116fc7e59b7b581fe1611a9e0ff2",
-      "pushed_at": "2026-11-02T11:18:56Z",
-      "stars": 10575
-    },
-    {
       "checked_at": "2026-11-20T11:48:43Z",
       "commit_sha": "d54562612a6b29403a93682daa37b981907333b5",
       "pushed_at": "2026-11-20T11:46:21Z",

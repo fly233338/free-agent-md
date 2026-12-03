@@ -2,12 +2,6 @@
   "full_name": "clash-verge-rev/clash-verge-rev",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "a0e57c59629e8c959aa6a6e862adf299ce9ca649",
-      "pushed_at": "2026-11-02T11:01:30Z",
-      "stars": 155687
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "2b7b7cc0e78acdbb6e79e3d4442ee5266459f5e3",
       "pushed_at": "2026-11-03T10:49:08Z",
@@ -180,6 +174,12 @@
       "commit_sha": "87de9bd5bf2005b0ae893b0f14e7f0d3a19c7097",
       "pushed_at": "2026-12-01T21:15:25Z",
       "stars": 161889
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "9bdd2c062399750f5461fe11c37b56d53f0bd89a",
+      "pushed_at": "2026-12-03T01:36:04Z",
+      "stars": 162110
     }
   ],
   "repo_id": 721767116

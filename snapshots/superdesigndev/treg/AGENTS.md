@@ -21,9 +21,27 @@ changing production behavior.
 Everything else in this file is guidance; these are the contract, and they win over any other passage.
 
 1. A team's own key always wins over treg's, is never metered, and is never routed or overflowed.
+   One fallback, on by default: when a team's own key fails a root catalog call (the provider
+   answers 401, 402, 403 or 429, or an error the capacity signature table reads as the account
+   out of money or allowance, or the call is held out of credit), treg sends it once more as a
+   separate child (`{call_ref}:fallback`) on treg's key, an ordinary metered call with its own
+   hold, and relays that answer unaltered, marked `X-Treg-Served-Via: own-key-fallback`. Only a
+   GET, HEAD or POST whose body treg holds, never an async or spooled row, a routed or hub child,
+   a row only the team's own grant or no treg offer can serve, or a team that turned it off
+   (`own_key_fallback` in its settings; `TREG_OWN_KEY_FALLBACK=false` turns it off for all). A
+   child that is refused, crashes or fails unbilled leaves the own key's answer. The child is its
+   own admitted call, so the protective call allowance counts it as one more.
    An operator's exact org/endpoint protective call allowance applies to every credential tier;
    it counts admitted logical calls, not money or provider credits.
    This temporary allowance permits calls when Redis state cannot be confirmed; it is not a durable cap.
+   One more own-key refusal, off by default (`TREG_OWN_KEY_CREDIT_HOLD_S`): after a streak of
+   out-of-credit answers from the provider on one team's own key for one endpoint, treg answers
+   that key's next direct calls to that endpoint itself, before sending, with a typed 402 that
+   quotes the provider's last answer, for a fixed short hold that held calls cannot renew.
+   One refusal on every key, off by default (`TREG_SUPPRESSION_ENABLED`): a call to a `people_data`
+   tool whose request names someone on the people opt-out list, or whose body cannot be checked, is
+   refused before it is sent (451, 413, 415, or 503 while the list is not loaded), uncharged
+   ([suppression](docs/context/architecture/suppression.md)).
 2. A hold (the balance `reserve` sets aside for one call) is settled or released exactly once, on
    every path: timeout, cancellation and exceptions included. A call of a team the operator put on
    the allowance (`allowance.listed`: named in `money_allowance_org_ids`, or every team under
@@ -56,10 +74,33 @@ Everything else in this file is guidance; these are the contract, and they win o
    binding with `location: "json"` explicitly parses and reserializes the top-level JSON object; it
    is not byte-faithful and must never be used with an upstream that signs or hashes the raw body.
    Never add upstream-specific modeling.
-   One more rewrite, on 4xx/5xx only: every spelling of an injected credential the provider echoes
-   back in an error body is masked (`***`) before the caller, an idempotent replay or the evidence
-   row sees it. The error body is read whole (gzip/deflate decoded) up to 8 MiB; on a credentialed
-   call one that cannot be scanned is replaced whole, never relayed as a prefix.
+   One more rewrite: every spelling of an injected credential the provider echoes back in an error
+   body is masked (`***`) before the caller, an idempotent replay or the evidence row sees it, on
+   every row, owned free polls included. The error body is read whole (gzip/deflate decoded) up to
+   8 MiB; on a credentialed call one that cannot be scanned is replaced whole, never relayed as a
+   prefix. Any other answer (a status below 400) is masked the same way only on a catalog row
+   marked `echoes_credential` (a provider that writes the credential into successful answers:
+   Meta's Graph rows, whose paging links carry `access_token`), before the caller, an idempotent
+   replay, a task record or the archive sees it, and only where the application holds it whole: a
+   metered answer or an owned free poll, both read whole already (a marked row's free answer on
+   treg's key is read whole too, never streamed unread); an own-key 2xx, read whole up to
+   `archive_max_body_bytes`, asked for identity when the archive records the row, otherwise with
+   the request keeping only the caller's gzip and deflate and up to the larger of that and 2 MiB
+   when it names a task; and an archive hit, also masked with treg's own credentials for its
+   provider. Only spellings of 8 or more characters that are not all digits, never a whole-body
+   replacement. Relayed exactly as without this rewrite: every answer of a row not so marked, and
+   on a marked row an own-key 1xx or 3xx answer, one past that bound (it streams on, never cut), a
+   spooled answer, one treg cannot decode whole (br, zstd, a multi-member gzip, or one past 8 MiB
+   decoded) and one whose credentials cannot be rendered. So on a row not so marked, an answer
+   that quotes a credential reaches the caller as received, is stored as received on a call on
+   treg's key, and is served so on other teams' hits; marking the row is the remedy. Stored copies
+   are masked with treg's own credentials for the provider off the call path: the archive refresh
+   worker stores a refreshed answer masked on every row, terminal task evidence is stored masked
+   on a marked row and as received on any other, and `GET /calls/{id}/result`, Activity, the review
+   judge and the staff archive read (`GET /admin/archive/body`) mask every row's stored copy when
+   they read it. Error bodies aside, on a row not so marked the call path renders no spelling and
+   searches no answer. A recording on a team's own credential is stored as received, since an
+   answer holding a spelling of it is never recorded.
    One more, on a metered 2xx and only while the deploy switch `TREG_STRIP_REPORTED_CHARGE` is on
    (off by default): the member the row's settlement reads the provider's own charge from
    (`settle.reported.path`, or `cost.reported_charge.path` in today's spelling) is removed after
@@ -77,7 +118,11 @@ Everything else in this file is guidance; these are the contract, and they win o
    A team's own key is relayed unchanged.
    A live-verified free catalog endpoint may declare an anonymous fallback; its empty binding list
    omits credential injection but does not strip or rewrite caller headers.
-   Routed endpoints and overflow wrap the child's answer and say so; they never alter it. A routed
+   Routed endpoints and overflow wrap the child's answer and say so; they never alter it. With
+   `X-Treg-Route-Strict-Filters`, the wrap's `output` leaves out list rows whose own field clearly
+   breaks a filter the caller sent (the contract's `row_filters`); an answer left with no row asks at
+   most 2 more providers, each billed as usual (Max-Cost caps the total), and reports it in
+   `_treg.strict_filtered`; `raw` keeps the child's body whole. A routed
    call reads each child's answer up to the same 8 MiB; a larger one is that child's unbilled error. With
    `X-Treg-Route-Verify`, an email or phone find makes one more linked child call (the check), with its own
    reservation and charge, and reports it in `_treg.verification`; the find's answer is not altered. With
@@ -96,7 +141,7 @@ Everything else in this file is guidance; these are the contract, and they win o
    row reads (usage meters, `expect` success leaf), then relays the file byte for byte; it is never
    archived or replayed.
    Free answers needing no body evidence (an authorized final fetch, or a free `utility` reference
-   list with no ownership rule) stream in full.
+   list with no ownership rule) stream in full, save on a row marked `echoes_credential`.
    `/table/` runs the same call through the same road and returns it as rows and columns; it never
    changes what `/call/` returns (docs/context/architecture/table.md).
    A keyless agent-payments call (no treg credential of any kind) has its payment credential
@@ -104,9 +149,11 @@ Everything else in this file is guidance; these are the contract, and they win o
    by treg and removed before the relay; nothing else it sent changes. A request carrying any treg
    credential is never read for a payment (docs/context/architecture/agent-payments.md).
    A 2xx async answer is read whole (bounded) to record the task it names, then relayed byte for
-   byte; one too large streams untouched and is not recorded. `/tasks/{call_id}` polls that task
-   through the same road and reads the answer with the descriptor; it never changes what `/call/`
-   returns (docs/context/architecture/tasks.md).
+   byte save the credential masking above on a marked row; one too large streams untouched and is
+   not recorded. `/tasks/{call_id}` polls that task through the same road and reads the answer
+   with the descriptor; it never changes what `/call/` returns (docs/context/architecture/tasks.md).
+   The people opt-out check reads a `people_data` call's query, path and body and either refuses
+   the call before any relay or leaves every byte as sent; it never rewrites a request.
 5. Balances change only through money's six entries: grant, topup, reserve, settle, release,
    revoke. `revoke` only takes back the unspent credit of one top-up Stripe refunded (and its
    bonus, in proportion), never another payment's block and never below the unheld balance.
@@ -142,7 +189,7 @@ agents then built against a constitution that was wrong.
 |---|---|---|
 | `routers/` | HTTP and MCP translation in, response shape out | business rules, query orchestration, money |
 | `application/` | use-case sequencing, transaction boundaries, compensation, cross-domain composition | empty wrappers around one-domain CRUD |
-| `domain/` | rules explainable and testable alone: `identity`, `governance`, `connections`, `tools`, `catalog`, `capacity`, `money`, `asynctasks`, `feedback`, `hub` (a maker's tool made of tools: the manifest, the reference language, the graph), `showcase` (leaderboard applications, tiers, badges, consent), `images` (picture kinds, sizes and limits), `plugins` (a provider's pure functions a catalog row names, resolved by import) | routers, application, concrete SDKs |
+| `domain/` | rules explainable and testable alone: `identity`, `governance`, `connections`, `tools`, `catalog`, `capacity`, `money`, `asynctasks`, `feedback`, `hub` (a maker's tool made of tools: the manifest, the reference language, the graph), `showcase` (leaderboard applications, tiers, badges, consent), `images` (picture kinds, sizes and limits), `suppression` (the people opt-out list's identifiers, normalizing and digests), `plugins` (a provider's pure functions a catalog row names, resolved by import) | routers, application, concrete SDKs |
 | `infra/` | DB engine and sessions, crypto, upstream relay and SSRF, ratestore, the shared key-value store, email, Stripe | decisions |
 
 - Domains do not import each other, with four sanctioned edges: `governance -> identity`,
@@ -179,17 +226,24 @@ agents then built against a constitution that was wrong.
   through its staff API (`/admin/showcase/*`), never the tables. `application/images.py` is the
   only writer of `user.avatar_key` and `org.avatar_key`. The public leaderboard never returns a
   team, an exact count or money. See `docs/context/architecture/showcase.md`.
+- **Lifecycle email.** `application/lifecycle_email.py` is the only writer of `LifecycleEmail` and
+  `user.lifecycle_email_off_at`; every lifecycle email skips a person who turned it off. See
+  `docs/context/architecture/lifecycle-email.md`.
 - **The call runtime is self-contained.** `src/treg/application/call/` depends on no management
   code (routes, login, OAuth consent, Stripe top-up), reads only membership, deny rules,
-  credentials, catalog prices and balances (plus, when a policy extension asks `call_admission`,
+  credentials, catalog prices, balances and the people opt-out list (plus, when a policy extension asks `call_admission`,
   the team's first owner and whether it ever bought credit), and writes only what
   `tests/test_call_architecture.py`
   allowlists (the ledger entries, the allowance counter, its refills and queued call charges,
   idempotency claims, OAuth refresh, audit and telemetry, first-call
   markers, tag budgets, capacity marks, overflow spend, the member's daily-cap slot, the per-team
   archive-question marks, durable provider-resource ownership, the task an async answer names,
-  Redis org/endpoint quota admission counters, the shared provider rate window's members, and a
-  sampled routed call's short-lived pairwise-comparison marker). Extend the
+  Redis org/endpoint quota admission counters, the shared provider rate window's members, a
+  throttled team's shared in-flight places (money.md "Team backpressure"), a
+  sampled routed call's short-lived pairwise-comparison marker, and the short-lived per-team
+  balance-empty mark a confirmed balance refusal leaves in the shared store, and the
+  short-lived own-key out-of-credit mark a streak of out-of-credit answers on a team's own key
+  leaves there). Extend the
   test's allowlist in the same PR as any new write, and expect the reviewer to ask why.
 - **The tool hub** (`application/hub/`, behind `TREG_HUB_ENABLED`) runs a maker's recipe as ordinary
   calls: every step goes through `execute_call` under its own hold, a catalog step as the caller and
@@ -247,7 +301,8 @@ isolation boundary. Read the fragment before touching any of them.
 ## Development
 
 ```bash
-uv run --with pytest-xdist pytest -n auto -q   # daily local default (same shape as CI)
+uv run --frozen python -m pytest -q tests/test_x.py   # while working: the files you touch
+uv run --with pytest-xdist pytest -n auto -q   # once, before opening the PR (SQLite)
 uv run --frozen python -m pytest -q            # serial: debugging one test, or order
 uv run treg --help                             # the CLI from this checkout
 uv run python -m treg                          # the server
@@ -258,9 +313,16 @@ scripts/dev-local.sh up                        # live dev stack on :18790 with i
 TREG_GO_BUILD=1 uv run --with pytest-xdist pytest tests/cli_go -n auto   # its parity with the Python CLI
 ```
 
-xdist is pulled via `--with`, not the lockfile — same as CI. Every test process gets its own
+While working, run the test files your change touches, in seconds; run the whole suite once,
+before opening the PR. CI runs the whole suite on Postgres on every push, so a whole local run
+after each edit only repeats it, slower.
+
+xdist is pulled via `--with`, not the lockfile, as in CI. Every test process gets its own
 database (a sqlite file per pid; under `TREG_TEST_DB_URL`, a Postgres database per xdist worker),
-so parallel runs and side-by-side runs never share one.
+so parallel runs and side-by-side runs never share one. CI runs the whole suite on Postgres, where
+production runs, and only a few local-development files on SQLite: a test must pass on both, and
+Postgres enforces what SQLite lets by (foreign keys, 32-bit integers, no dev sign-in code; seed
+teams with `conftest.seed_teams`, read sign-in codes with `conftest.email_code`).
 
 - **Dependencies change through `uv add` or `uv lock`, never by hand.** `pyproject.toml` pins
   `required-version` so an old uv refuses to run instead of rewriting `uv.lock`; CI uses `--locked`.
@@ -314,7 +376,8 @@ so parallel runs and side-by-side runs never share one.
   goes in the PR body, never into a fragment or a comment. A fragment moves only when a mechanism
   changes; `drift.sh` naming one is a prompt to check it, not an obligation to write. No dated
   per-provider sections in `docs/context/architecture/catalog.md`: a provider's quirk lives on
-  its row, in the most specific note. Write and review every summary and note against
+  its row, in the most specific note. A tool that takes or returns a person's data says
+  `people_data` (on the row, or on its capability). Write and review every summary and note against
   `docs/context/architecture/catalog-schema.md` ("Summary and note"). No per-endpoint tests: the
   round-trip test over every shipped adapter and the validator already judge the rows, and a test
   that restates a list of declarations is deleted, not extended. Code a data change needs ships in

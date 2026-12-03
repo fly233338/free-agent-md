@@ -2,12 +2,6 @@
   "full_name": "Kilo-Org/kilocode",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "4161adca4e7704133c49714ae1492d7db456e94e",
-      "pushed_at": "2026-11-02T11:13:50Z",
-      "stars": 27832
-    },
-    {
       "checked_at": "2026-11-04T11:01:57Z",
       "commit_sha": "080ca6c41399e014cfcc8657202863bb8e3ab6d6",
       "pushed_at": "2026-11-04T11:01:53Z",
@@ -30,6 +24,12 @@
       "commit_sha": "68a4c3460cb7c9654d4888e7af09253df3e2de9c",
       "pushed_at": "2026-11-22T11:31:38Z",
       "stars": 28081
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "cfaf4efe5c48de78800e699ec5bd567dbebded3f",
+      "pushed_at": "2026-12-03T02:30:35Z",
+      "stars": 28189
     }
   ],
   "repo_id": 946087422

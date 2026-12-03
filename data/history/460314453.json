@@ -2,12 +2,6 @@
   "full_name": "Tencent/tmagic-editor",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "c50c245fbb2dfa534ee0ddfaadc54ef46aa43652",
-      "pushed_at": "2026-11-02T07:53:49Z",
-      "stars": 4949
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "c50c245fbb2dfa534ee0ddfaadc54ef46aa43652",
       "pushed_at": "2026-11-02T07:53:49Z",
@@ -180,6 +174,12 @@
       "commit_sha": "83dc28cb3a48a8f54729b8ed6739d041502780ae",
       "pushed_at": "2026-12-01T09:10:50Z",
       "stars": 4968
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "274e3ac0607b86ecb084342a3586b7d821a0ae58",
+      "pushed_at": "2026-12-02T08:23:40Z",
+      "stars": 4969
     }
   ],
   "repo_id": 460314453

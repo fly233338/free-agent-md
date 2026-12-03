@@ -2,12 +2,6 @@
   "full_name": "earendil-works/pi",
   "points": [
     {
-      "checked_at": "2026-11-02T11:18:59Z",
-      "commit_sha": "7b991fd96aee530b2ecfb5327f6c82d197f36395",
-      "pushed_at": "2026-11-02T11:15:23Z",
-      "stars": 119489
-    },
-    {
       "checked_at": "2026-11-03T10:57:56Z",
       "commit_sha": "90b42bca6ed161b8e7ee40ceda9755205c2882ec",
       "pushed_at": "2026-11-03T08:34:40Z",
@@ -180,6 +174,12 @@
       "commit_sha": "8a2fe6a6d6a86f1524079755e3698d012176e841",
       "pushed_at": "2026-12-01T20:54:47Z",
       "stars": 125092
+    },
+    {
+      "checked_at": "2026-12-03T02:30:38Z",
+      "commit_sha": "4fcd17e92adaf1595e206768dbbd2904b1147595",
+      "pushed_at": "2026-12-03T02:12:34Z",
+      "stars": 125318
     }
   ],
   "repo_id": 1035029907
